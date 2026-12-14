@@ -1,13 +1,109 @@
 {
   "kpi": {
-    "total": 7447,
-    "domestic": 4316,
-    "global": 3131,
-    "todayNew": 4,
-    "todayDomestic": 2,
-    "todayGlobal": 2
+    "total": 7481,
+    "domestic": 4332,
+    "global": 3149,
+    "todayNew": 15,
+    "todayDomestic": 3,
+    "todayGlobal": 12
   },
   "domesticNews": [
+    {
+      "title": "영덕 육상풍력 17곳 사업비 약 2조원…주민과 수익 공유가 관건 - 경북일보",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE02aWZ3ZEdLc3BTZXFIYUlKck9vYTJ4bXJDZkMyMVphQUdoMFFoUm9HSkl5a1FZODBxSHVpU0V3amNGUzgtWVdUeC1hUTBVNGRFSDBZb1lLQXkzTFExc2xndEFtcV83TVNEWC1nSHUzaw?oc=5",
+      "date": "2026-12-14",
+      "status": "신규"
+    },
+    {
+      "title": "SK이노 E&S, 798MW 전남 해상풍력 자금줄 풀었다 - 뉴스톱",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ld0JzcUtLYWNTN3pXa0dBRF90am96UDF5WFlNRWsyeDZsbEhOYVRXczRfMU1VRU5wMzhEckNOaEtFT1c5S296amlNWjVLVE5ycnRvTWdsYWlESUVMSGc?oc=5",
+      "date": "2026-12-14",
+      "status": "신규"
+    },
+    {
+      "title": "SK이노베이션 E&S, 전남해상풍력 2·3단지 금융협력 MOU 체결 - 매일일보",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1LOUtLYUdvVlVMMU0yMjVZbS16RjZCMEU0UkZRS1VXS25kS21lal9hcWJaMmoyMEN1X2hCbEpyak1MeG1lc2hMQWUtOGdxWERvVDNGWVhVcWx1SWt5elpxek1VTWs?oc=5",
+      "date": "2026-12-14",
+      "status": "신규"
+    },
+    {
+      "title": "[중화학 ON] SK이노 E&S, 전남해상풍력 2∙3단지 금융협력 MOU 外 : 네이버 블로그 - Naver Blog",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNV2hsS3FsZ3phSnc4TjR4d1ZxNjV1Wnoyd0dEZ2phU08wdS0xZlRSdW1vV1Ffbk41Wlloek0tMTZFeGhTaXU1clFGLV8xNl9CVWpCakNqdGJiaUNfU0lCbnkwLWdtelBkcVhBbktUNnFJUldmSkI3Q3hOUnNuU0lLWUNubXNLOGphd3NpLWNDQQ?oc=5",
+      "date": "2026-12-15",
+      "status": "신규"
+    },
+    {
+      "title": "구글 이어 애플도, 첫 해상풍력 PPA 체결...아이폰 사용전력 재생에너지로 - 임팩트온",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAyOWRSaXNZQ0MtQVg4U2h4dzFnclVPdGVYdDdyVDJZNGxMQUs5VFF0WjkzVlFjMG5Rc2hLZmQ0RmE1ak5QQ3o0czBYNkNBaXEzM1d2SldPQnpKaVdDRTFCWENqRUVsaV80RHc?oc=5",
+      "date": "2026-12-14",
+      "status": "신규"
+    },
+    {
+      "title": "SK이노베이션 E&S, 신안에 해상풍력단지 추진 - 조선일보",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdGxsN3lySjQwTUJGOFVaWUFiUmdRRXlURktad21mOFNPVmtKblVWUF9DMDRyeFVJZzRURDZHZWIxTjFkY0U1ZGxiSC1ETUx0U0hyVnpNR3ltNGhPcEk5Q2xRRVQxV0FxdUFuY0lhM1BsSndqTjllVF96aktuczlLWTJMRVhWVTgyTlN3RVNB?oc=5",
+      "date": "2026-12-14",
+      "status": "신규"
+    },
+    {
+      "title": "대명에너지, 베스타스와 '곡성 천지 풍력터빈' 공급계약 체결 - 더구루",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBxRjU2NUJlWThKd3R1UkRGWWQ1akZncEU0T0VLYW9veXh3QTI3Nkdtckdmek9PWHRwLVJjVlhNQjQwS1VYYXF0RWtocmdfSF9FWXN2RTFVYWJHMkxYeFZGMWlzZw?oc=5",
+      "date": "2026-12-14",
+      "status": "신규"
+    },
+    {
+      "title": "군산조선소 풍력단지 조성사업 '속도' - 해양통신",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4yZlZhM1BxeElPYkRWYnNtR2I4c1RLZjZRU0NreXBLdVYtdlJmeGtyeEJITGE4XzVwWXhpQnltM21NcWFlbERxYUQ2T2xTcjBsbXI1cGpPTkhDT2o3MXhfYw?oc=5",
+      "date": "2026-12-14",
+      "status": "신규"
+    },
+    {
+      "title": "초기 비용 큰 해상풍력 항만…\"투자 회수 길 열어줘야\" - M이코노미뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAzQXA2LThGcEpKTG9NQnE2QlhRMTVwR3E1MU9zWjBzZE5IMEpmUUxUZ05JZjZMOV9wVzQ2QTA4TmlZei1HbUR0Z0Fjb1RJMWVMVGo1d1ItRzZrV1pacTFIRlVtbnRZemc?oc=5",
+      "date": "2026-12-14",
+      "status": "신규"
+    },
+    {
+      "title": "태백시, 풍력 이익 시민 삶으로…‘태백형 기본사회’ 확대 나선다 - 강원일보",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5GQVNaeS1jR18ydjdoQVlDcmV3bUt1Ym1ub3lxVWl2T2RBSUJJQ1IyMUdabzNYd1ZEZjYydlB0ZjBnOHNjajZhSFBndHJOemxkb3k1ZXR1WFFYbU0?oc=5",
+      "date": "2026-12-15",
+      "status": "신규"
+    },
+    {
+      "title": "CIP 입찰 불발··· 하반기 해상풍력 입찰 경쟁 구도 급변 - 일렉트릭파워",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB6b2pOQ0xZTEI0N1d2aTI2QXkyMHZ2dmJGN05MR2EybzNyd0ZMRUItbjlUWkJfNUFYOTBpZ0E5bDlrSXJlWm11ZGlEcG5nMzVMVXkwZXNrd040VF8zZDlBa3gxVmctUQ?oc=5",
+      "date": "2026-12-14",
+      "status": "신규"
+    },
+    {
+      "title": "씨에스윈드, 덴마크 자회사 생산 거점 통폐합…글로벌 해상풍력 위축에 숨 고르기 By The Guru - Investing.com 한국어",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5qbDQwQW0wTFp0OXJqWnU5NVl4cWxGaHdWQ2ZXMFlRWmFmajJkQnZ3aTVqZnYtVGZna2NIdDkzcjhzekF0OUl0ZnlFXzRmZU1mREVXUktCVVFXMVZ3bURTbnRwSm5BOVE3VE13NnFkdVI?oc=5",
+      "date": "2026-12-14",
+      "status": "신규"
+    },
+    {
+      "title": "재생에너지 지중화 31조, 해상풍력 지원 2조… 고삐 풀린 ‘예타 패싱’ - 조선일보",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOaW9sdHRBdUVPZFhnbHhaNzc5NnI0dHJKWllCVEgtV3IzNWxRdlVsTW9jclloRWppTnFUaEI3bEl4TGI0Y2JtN21iTEFBRlFVZHlDbFdFYWJTTnBEbmlpQUl1aWJKWFVoZ2FZZjlqNndFNXcxcFhXc2todDZyOGRITHZoRnl6T2RFcHRGaTl3?oc=5",
+      "date": "2026-12-15",
+      "status": "신규"
+    },
+    {
+      "title": "인천 옹진군의회, 해상풍력으로 섬 일자리·주민 소득 창출 모색 - 기호일보",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBfQXZ1TGtOZmVEUkZjaDNPNVhoeVRvUmlndnJSUDF2Nk9ZakRzaEZTeC1SUGVYd0t6cldKd0pIb25ib3c2SURYbW1hZFhuU3duMWJUWDk4bUFUSnhON1dUektycnhLcmxSSzB2dDlrRQ?oc=5",
+      "date": "2026-12-14",
+      "status": "신규"
+    },
+    {
+      "title": "SK이노베이션 E&S, 전남해상풍력 2·3단지 금융협력 MOU - 연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ObmRGRFVhUmJDa1VjQnFCQ21zcm9nbzVBSExBRlBJQV9iZ1hCMHVySXpOU0RHLVM5NnlQN2t4cmtROTFmOUt0Nk1iQnZ1NDR1cjdIbHBpVE1pTFXSAWBBVV95cUxPUUJnaGZNeUVRSmp5cFYxdVJkck5lc25uZ241SWl5Tlpvb29WWDRHQWtXNGs5MVNoMFNad0R1UG4zM0ZKb2NRMGd4VWZfQnVMRWk3TU03SzFta3hpTk1zdGI?oc=5",
+      "date": "2026-12-14",
+      "status": "신규"
+    },
+    {
+      "title": "하반기 해상풍력 입찰서 CIP 프로젝트 1.4GW 대거 이탈...입찰 판도 지각변동 - 전기신문",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0zOElhTWl1aTJCUmdYaHZSTkdHdEhqSWZwSkk1aFB1V0IxTUhZS0szazRaLUNIS2Z4YkZISTRpTloxeVpDUzlJZUtzOXl5bkJmbEEtQkZTUHA1Y2UwcElTbzZPTVB4OTJ2WkpKctIBcEFVX3lxTE5DUFFYU09aN0VLRjI4RXVLQk1hOTJTenpLRXVJb3BfZ1ZROUt3a3phb2NCMnB3ZGlDNG5aMWVCeTNFelFuem1zckpsTy12UkN1SlE1LTh2UG5yUGhLRVZCWFJVRkx0cFBwRy1sMU1WdVg?oc=5",
+      "date": "2026-12-14",
+      "status": "신규"
+    },
     {
       "title": "일본, 부유식 해상풍력 ‘대량 시공’ 연구…해상작업기지 구상 - 울산저널i",
       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB4RlhFNXFodnJSZGtJaDBqYXJ4NzFrNDFLc0N6d2JsanJuZUFTVVMwRjZFeXhqSUM4NXJJLVNWQVYxRUJHelJmb1ZiLUltNWtQdi1ITjRaam01bWFUMkJVVnMxMm1HbElzTkVRNU9hTGMzelE?oc=5",
@@ -1711,105 +1807,117 @@
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ZMllYSHhULXBTaU9rRVNJdVhRLWlGbmU4cXpqSUJtdlZFS0J0bUNZeXQ0TWVhaG1LY0hHTlJpZFRWSGNhaDdrdUlTWkc0SnJqVUR1OG5rSXJ5TmJ5LV9z?oc=5",
       "date": "2026-11-25",
       "status": "신규"
-    },
-    {
-      "title": "진도군, 해상풍력 집적화단지 해군 작전 협의…이행합의서 체결 추진 - 녹색경제신문",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1yS085dTJFRGhmM0xLQThVbWMyRE9jejlZYTBZNTVpN3pQYVFIOE5rdVhPY2kzdUcxbkRMOXJtTGtZUUxBSVpDbmZvcW41LVpBM2ptYVlseHp4NzdENXFFbDUxTmY2ZUlR?oc=5",
-      "date": "2026-11-25",
-      "status": "신규"
-    },
-    {
-      "title": "서부발전, 해상풍력 기업과 태안해상풍력 협력 강화 - 일간투데이",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5EMmJwT29pd0JvaFJEbTlfNkh5UFRnNGZybFgyQ3RSM0RMay1SQ2hqV0pUNk9oNVh6V1VBX0E5VTFhazR0M3FDN1VyajVMREJ2Yk9xYjVZZlhRR0JJQ0txMHBmOUh4cU1FeDdv?oc=5",
-      "date": "2026-11-25",
-      "status": "신규"
-    },
-    {
-      "title": "서부발전, 504MW 태안해상풍력 내년 착공 준비... 지역 일자리 전환이 과제 - OhmyNews",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBpdGNaTHYyN3h6T0l1VFpLS3NrRTltNVdpMVZGdEdXdlNXWUZrWHJjVG81S1dXT2Jrby1sY1hTY3BKQzNWRGJ1UTJZUHpVX3VnbHhYUGl3Z0dISFdpalZrRkl4d0xvMFB6SUs3dER6WWlIclpuTzhn?oc=5",
-      "date": "2026-11-25",
-      "status": "신규"
-    },
-    {
-      "title": "서부발전, 뷔나에너지·CIP와 태안해상풍력사업 성공 추진 위해 ‘상호 협력’ - 에너지플랫폼뉴스",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1TVHpEdy1STk00QTZscUgwS3BPNUNqVC0zZUJSTXoxYkJGcGF6VXd2ZFRIUVBJa2NIdzlEQTVPNTgwYlMzd21QTlNTZ0o3cTJVUFBjTDNEQmFYS3FiclhmUnF0QVpQTFNyVVVZY9IBcEFVX3lxTE11MHg1WThOY194N0tkMi1kWEhkMWlnNGtxOVl4bHd0ZnVwVWtzUEdrMkZrU1lBWllkY0hhVEp6NUY5X2ZVMmdoc0puc3Z5WTdVcExGVXlnN3ZZcWlkYW95ZlF2bWNjOGRsM25UV0d3czE?oc=5",
-      "date": "2026-11-24",
-      "status": "신규"
-    },
-    {
-      "title": "서부발전, 태안해상풍력 착공 앞두고 사업 방향성 점검 - 매일일보",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBTRU41U295bmhfQjdIQ0ZNWng0NmU0ZXI1SndFdWVxMWhuUkpFdmxRcjhhbzNjY0lPNWxCclk3bFJaZU9pWEF5MThKd2lXa2FERm96TnpNZWNFRHNtZ0dMWFhzR1M?oc=5",
-      "date": "2026-11-24",
-      "status": "신규"
-    },
-    {
-      "title": "영덕군, 육상풍력산업 활성화 위한 ‘세일즈 간담회’ 개최 - 데일리대구경북뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9IYXVYNGFubHdQWFJfMVRzaU5NMjFYLTJJTGpQekhaYV9vNmJPV0dEXzZTZVFKMzFkbzhUYWRSRVdNd2oxeGJHWGdzSzl0OVNPVlNhMkh1Rk5kTjNvREpKT1RNY3pGZw?oc=5",
-      "date": "2026-11-24",
-      "status": "신규"
-    },
-    {
-      "title": "504MW 태안해상풍력 내년 착공...서부발전-글로벌기업 협력 강화 - 에너지신문",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5tcFVER2lQcDdaRlZqajJoVUdISkxSSlNXMXNpQUJGM1ptaFQyWWY3V2ljZ3hJQ09fclBxZ2FCNHhVbmhocmFrTXlmRXR3cnZWdjRqb2pPMmRNYnoySW13Q21XcVg5c1RVcmliall4eFhBZw?oc=5",
-      "date": "2026-11-24",
-      "status": "신규"
-    },
-    {
-      "title": "해상풍력 업계 “사업 추진 여건 개선이 선결과제, 가격 인하는 그 다음” - 산업일보",
-      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5PSURXRkxCMEtTaTByeWR3cE9TOHp2dHdnYXpNa3NGMC1ucUNvaTlnejhKQy0wRTQ4R2xmTGRrLVN1Y2dk?oc=5",
-      "date": "2026-11-24",
-      "status": "신규"
-    },
-    {
-      "title": "세계 1위 배터리 기업 CATL, 해상풍력 시장 출사표 - 더구루",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE52bExZOFYtbFppX3pDQjF4NTB0eVRFRXI0anljb0lDS3Z3Qm5rczJyOFpoeGw0RHpMQ0FFV1RSLURXVy1LNjY3S1FUOW5ZNUJ3OWRnMTFacFBhSzZaQkE?oc=5",
-      "date": "2026-11-24",
-      "status": "신규"
-    },
-    {
-      "title": "해운대 청사포 해상풍력 5년만에 재시동…주민 반발 넘을까(종합) - 연합뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBxaE1NNEF3cThYb2ZmSWNCOEwxYlhjQU0wTXJJa0pGZ0NJNkZhZ1Z0cmE3bU5nSnQtRUJxckdkbDNraG96cTFiR1NSSjRzM2lfeXl3Y3hKLUo3YTVqelBPU9IBYEFVX3lxTFBxaE1NNEF3cThYb2ZmSWNCOEwxYlhjQU0wTXJJa0pGZ0NJNkZhZ1Z0cmE3bU5nSnQtRUJxckdkbDNraG96cTFiR1NSSjRzM2lfeXl3Y3hKLUo3YTVqelBPUw?oc=5",
-      "date": "2026-11-24",
-      "status": "신규"
-    },
-    {
-      "title": "서부발전, 글로벌 해상풍력 기업과 504MW급 태안해상풍력 개발 속도 - 인사이트N파워",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5xdEZJUVU2b1NDeU5qX0NoX0hENFRsbUVLdEZsNzdDLUxhbkV2LWdjdlpYQlVCTHJjWU1YV19sWTByWm9SVVpfWUNDS2pYUWdIb2Q1YktPRTVIYVBDdWl2RTdhT1ZXUQ?oc=5",
-      "date": "2026-11-25",
-      "status": "신규"
-    },
-    {
-      "title": "[해상풍력 얼라이언스] POST-RPS 전환기 맞은 해상풍력…‘고비용·착공절벽’ 넘어설 해법 모색 - 전기신문",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1GMzRZSW5xa3hyLVBWenhSVmZOMEJNakw1cFZpS1JLTlQtTF9nTlVWOHZRNFBjRWxReGdlSWphQlkwcVllM0R3akdxTHowMnJmeG1jWmMxaVgyUVVNX1NIZndrUGJWT0g4MmtYWWw5SG3SAXBBVV95cUxNRjM0WUlucWt4ci1QVnp4UlZmTjBCTWpMNXBWaUtSS05ULUxfZ05VVjh2UTRQY0VsUXhnZUlqYUJZMHFZZTNEd2pHcUx6MDJyZnhtY1pjMWlYMlFVTV9TSGZ3a1BiVk9IODJrWFlsOUht?oc=5",
-      "date": "2026-11-24",
-      "status": "신규"
-    },
-    {
-      "title": "\"태양광·풍력 연 2천억원 세수 효과\"…서구 공무원의 신박한 연구 - 아시아경제",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ONlFrSkc4Z0xoUFBaMWs4aVppVm9pVTVNUEVRbjhfSVU5TUg2WGFjVW1xeVVFQmJTZ2VCQXV5Q2doZEJ6bVhlY0JTdkhLYWZVckFQalNqTnRuSXJWNzVTWA?oc=5",
-      "date": "2026-11-24",
-      "status": "신규"
-    },
-    {
-      "title": "세계 1위 배터리 기업 CATL, 해상풍력 시장 출사표 By The Guru - Investing.com 한국어",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBCdGxqbGEwaDdVNThFdnU1U0tnSm51X0UySG9CT3VZdXd6UzhtdXh2TjlXSUxidVJqU181X3RqRkY0SElJWWxEMjFJQzNoaHctRzM5SjRza0k0VV9tZlZGbmIteW9BTzZtUjNaa3lIRnE?oc=5",
-      "date": "2026-11-24",
-      "status": "신규"
-    },
-    {
-      "title": "전북교육청, 부안군과 교육협력 간담회 \"해상풍력 인재 육성\" - 뉴스1",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBndmJnOXEtWW5YZXhSWWlKMFB2NW5vT3g5WmVhME5MS2k5OTU0R1VLWUoyVE9uQ0h1TnFKU1JsNzNmVVJBdU5zUTdCNkRvRW1LN3VmUg?oc=5",
-      "date": "2026-11-24",
-      "status": "신규"
-    },
-    {
-      "title": "서부발전, 글로벌 해상풍력 2社와 에너지전환 이끈다 - 전기신문",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5DNGxDOXhVeWJjem1lM20xcmhjcHhRM2UzaV9zcEJFdFJBaHcxLWlCUldxeF9VcGFyRVBLOWNIVTBJR3ZIX2xWX0RnTWJfWnVOX0U0OGswSWxCZnBiZlZaTUpFQ1dUWmw1UUh2ctIBcEFVX3lxTE16N25pd1h0MHlZX0Raa3hIVDZBS0U3RVB5QUk5azNEYTVIQ1dNMFJoa0VoWWx3bGh2cnpmQW1OaUpvZE1uS2JGXzMwXzY5QlNBNml3cHFBdk5SaHdSWTUyYXg5cGw0WTNhN01SUEhSWkU?oc=5",
-      "date": "2026-11-24",
-      "status": "신규"
     }
   ],
   "globalNews": [
+    {
+      "title": "RVO Receives Multiple Applications for Dutch Offshore Wind Farms Gamma-A and Gamma-B - energynews.pro",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUmVqRE1kU1dRTWJ1cEZCZWR2TEJRRnVRaXh1WVktd0g0ZHU1ZGpkdmJnUmR6SVhna0l1WEtkeTM1YWptNkRtbEkwTjNXRXJCOHZqNlo0cnp5X3VRT1NKc3V0QW5seXJiUTljbVBFSWQ0WlV4aU81X0VHNG11NUFNOWJKbXZtVzJyVUlIREQzbEpSNEpuR0FRZnR4OHE5Y3ViWjZlUFlmekVJOGpEd1g4?oc=5",
+      "date": "2026-12-15",
+      "status": "신규"
+    },
+    {
+      "title": "Ørsted’s generates first power at 924 MW offshore wind project in New York (US) - Enerdata",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOaXFySnd6UW5HcFZUWUtvb21qVnhlUUxBTG5PUXh6c2ZUUzlVTllhUnE4LUlmTE1tbmU5azFVSl9KMGZDbzFZT25KTVdIY2NqZDhqbW0wcDBqU0pTYy16WS1ET3puc19WR3MzZjlsUENkUTVoR19ERU5YTTNHQkV4Nm9uS2FwUEtyZUl1N3JPRWFXbFRTTGVzWkdKMXpuUWVfeVJQMlAzTG1Ud3VpMFhEYlRKQ2V1anNZS3J0RHJkeHZ5MGlxSi1wS3paRQ?oc=5",
+      "date": "2026-12-14",
+      "status": "신규"
+    },
+    {
+      "title": "Wind energy company contends EPA trying to ‘kill’ offshore plan - DredgeWire",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVTZsSnZWS1FsY1FYUFRNd2M4ZW1YdlpQN0pkRkU5eWlpMVFMQ19Jd2tJYnhycHVQd082STdkQUJKQmlGdVFTUXcyeFQ3d0hsUVBKaHF3SE9ydWdqUExzaDU0OTIxWjdPYU5KOW1yWXIwRUhZZ0p4VUpSODJSU2llN1E0cjdJN2owOEVwZjdB?oc=5",
+      "date": "2026-12-15",
+      "status": "신규"
+    },
+    {
+      "title": "Apple signs 100 MW power contract with Germany's 64-turbine wind farm - Interesting Engineering",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbFVHTXFZdDZHTnVUMjNYa0JYTzZCam5aT3pBVGpCdFk3enYwWl9GRHhwY3k1OGJnLXRJbG5qM0RoOVAtMEVkbVQxeXVXZUM0TVEya0NtMmhxSnpfb0JMQ1pOQUQ4QjBzeWdZajNfREsxSE1wOGtkLTIxMGlwcldSWGl4dw?oc=5",
+      "date": "2026-12-15",
+      "status": "신규"
+    },
+    {
+      "title": "New Jersey Offshore Wind Lease Suit Targets $1.1B - On New Jersey",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA0VkxEck15Y1NXVW1WTmlHUDJoNWtHR3J1emNPN1p3Qkw1QmRxcGR0THBBZ2NheXpXSFVFb2wtQjdYWFpsUTVabVM4aVNHMVpWYzFXUEFmX0JuZGE3NFp2M0dSTzg?oc=5",
+      "date": "2026-12-15",
+      "status": "신규"
+    },
+    {
+      "title": "Power & Nature: A Conference on Accelerating Electrification, Offshore Wind and Grids with Nature and People as Allies - International Union for Conservation of Nature | IUCN",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZjh1OUJmWXl1ajR5ZFhoVHU0Mm5ORVE4R3VXaU9FN2FjTXdhMDJmSDBkTVk2OVJ3MHpNal9GQ21qekFtUVU3TjFabWp6bG16eldfUDZQbFFaQnFORU1CY0FvN1BxU214NFJHcDRFWVU0cjUzYm9ldC1Wb09aMHM0QnNFRllZaDAxaG5kZjJ2VW1MVy1OX3cyd0hocGtJelRicWJ4bktObjA0ekFGOFJYRFU0V1RXSFk?oc=5",
+      "date": "2026-12-15",
+      "status": "신규"
+    },
+    {
+      "title": "Apple Signs its First Offshore Wind Deal to Power Devices with Renewable Energy - ESG Today",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQ0FpUURtdENCRmJubVdkd1MxeFg5MmtyWGFad0g5ZHNCNDB2NFYyRDhraklWUFl2RzdXbkRKd1cwSkx2M1cwSndGaDhwaXJHWUkzNnRiTzJLc0ZZdjhDaVFwWHVFYTRqZUhzWEt5VzFRRmV2clNlcy1xUFRIRWtLTGtMb0tFaUdJT016dVl4Tzk5Um5oUG0yYjNJY2tFUDFqLU05LS0taFk?oc=5",
+      "date": "2026-12-15",
+      "status": "신규"
+    },
+    {
+      "title": "CT Sues Trump Administration Over New York Offshore Wind Project Cancellation - CT News Junkie",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVUoydlRHcDBvYnA0bUp2aU9CaHN2VU1QWEFETW9CNFJia2NjWmVqaFF6Qy1UemlWeVRyaUpZSk9Oem5fOGtvMUJnQzkzeUQ4dS1ER25Zdm8tMmVzdzM0OVg2SnZOYWM0N1loWktPUHV6WXN2WG1laU1oMDFMaUx6Y3l5MVAzQl94NzRjMXpuOXdzbFdnTFJWb053TEN5T0FBY1VGWlJTTGI3N29zaEcyNHVET2Q?oc=5",
+      "date": "2026-12-15",
+      "status": "신규"
+    },
+    {
+      "title": "New England’s expanding offshore wind industry marks 10 years - Maine Beacon",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMENXTHBmUF9pNFNNbm5ad1FBUW5rc0lVSXpLZVgtMXJvQnFaOURzS3pmT3dnOUZlNExVS0pGRmJPX2hyWVhvMXBwVkI5dEl0Vy10MEcxWEg3ZktoZFZBUk9HcWRCNGM1cXFrM05yYkNqV3pIQTNoanIxWjhlT3NIc01DVFRQTzJmRTVMOUNB?oc=5",
+      "date": "2026-12-15",
+      "status": "신규"
+    },
+    {
+      "title": "SSE Lines Up Cadeler Installation Vessel for Scottish Offshore Wind Project - Offshore Engineer Magazine",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbGg4QWpKTHV6c2gzb2ppc2dPTm9oTE9Fd0NrbUdIay03a3lKWm1OQjZNWkdzQndOSUdqclh5Mk9TRUk4cTVLSk1DTjVUSGtJXy02U0ZySHJBUGN1Q3pSNmRSN04zenoyRUNlTG5VbENDd3hnZktPY3lXMHA3djRLYXo5MFMtQ3RtQ2RQSmJHS01Qc3hlclp1ZlFiZ04wdk5yOUdkb05KY3UxM2pWSUNleXV6TQ?oc=5",
+      "date": "2026-12-14",
+      "status": "신규"
+    },
+    {
+      "title": "Offshore wind saved Southern New England ratepayers money, report says - The Providence Journal",
+      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQd1ZWazd2SXJXM01fWWdyV1JHQm5yanZBbVBYUThaZlJEbFhVVlVSY0pPTUNyYXhrTFhqMC1nTjlkUmgxU2ZpRnVDQ192T3NSQmIyOVUzdVJhbnJ3QnJndE5keFRWQnJ2MGxsZnozSWdyNm9YWGg2SUp4Mk10bFQzbTIyMVFSZVhOWW5QQzFHbTRsMGxmM1BPZW44dHlJdWpIaTZkTG9DelBENVpxdk5KaDNvRHBvSFo2eWlqcWE2VjBmQzVWeW1zeXJoaDUwM2FCeHl0aVRMYVRVSVNMaGtuMWpvNlg2N1gzaExxa05WNmNtZm1JU3pZOV9ySkxrX0ZEWXJONg?oc=5",
+      "date": "2026-12-14",
+      "status": "신규"
+    },
+    {
+      "title": "Netherlands Receives Multiple Applications for Two 1 GW IJmuiden Ver Gamma Offshore Wind Sites - Offshore Wind",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQnJYcjF5aUZ0RWEydjB3V2xCZC1IengyTUR5ZThPb1IwM2hyTUFzM2lscmpBaGNoc0t5MlBlZ1k5Ym02bDRNcDZWUkgwX3BRV3JBbW1VYVNldWdwM3BvNm1ZVEl6SDBlZkMxcGpsOVRmdWh5R1V1ejFtRXpiX2RlTktNRDZpdlUtS3MxUnk3YWR4dGdwNEh2R3NvekczeEV3VmVKaGducUxBdlpZTVBJLTA0Tm9iUWVPZlpJZTUzU2RfdWhqWWJTcml6RWFHTms?oc=5",
+      "date": "2026-12-14",
+      "status": "신규"
+    },
+    {
+      "title": "Another US Offshore Wind Farm Reaches First Power - The Maritime Executive",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORTdMYmh2OGg4ZmswRFZ6UHNiWVJQeGNoTHZrb2ltNWVYaEd6QjJVTHVQdDZPenNJZjlyUVF2OVVSWm8wSkZKWWs5bjlrTE1sb1F0azFRUFExSmRxUm1vQ3NKTXdxN0wyM3NkMl9qTE5jekpBQXRCUGZTYlZHZkU1R2RqMkRyYWZUVzg2cjNDUm9Sdw?oc=5",
+      "date": "2026-12-15",
+      "status": "신규"
+    },
+    {
+      "title": "Offshore wind farm could wipe out tens of thousands of seabirds, charity warns - The Independent",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQRFJ4SUFscVkwZ3pvT1VSOEl5UlBZazJtUkZ2LS04VDdBeHVEdHl1YmZ3VWJSX2kzY0F2RTQwS2VRMkpGZFFoT2dtbWxhblhyOTlPeWNxcnF5UllUU2NBcDBHLXN1QWhOb0ZlTndUb0FwdURDa1FEZGNlbGdKLWM1NFhPWG5GeUtUaHZlbHlqbkR0UEZ6V25DUXE2MWdUSVF5VDBBU2tyU1pOZG9MaFZ0OENYY0c4b25sZWNIX1NoLVZWOUFhckw1RTB6Y0o?oc=5",
+      "date": "2026-12-15",
+      "status": "신규"
+    },
+    {
+      "title": "China: 600-kW offshore solar plant aims to withstand level-15 typhoons - Interesting Engineering",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZW13YzVUaXRzQ1daWkJ0X1J6MmZydVo0Q3V1SkZ1X2paaTU2Vy1DYWd3UDF0VzdmYVpLdndLNnVOTk5zdVdnalVkakxlOGlIMXkyRFlyT1hUOUlpbEJYd3JlZlZ0c2lUMml5ekhxaVZuVkFIcEQ2Nm44cUhwLXoyaFVOZXRXTDRIWTVScUdwanM?oc=5",
+      "date": "2026-12-14",
+      "status": "신규"
+    },
+    {
+      "title": "Apple Signs Deal With German Offshore Wind Power Firm Windkraft - Investor's Business Daily",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSUloSFpZN040cEdsVFktRllMSFl0b0NLOHhfZkxIX21KdGxxbmtzNEJVMlo5ZWEyREd4QnRpanM2U01RLXU3MXBaNFJ2V0xNeVNMQzR1UzVGdnFFNTJYUW5qeHEteTlpanNLYVctaFJxU0E2Z1BnaXVvMUNQZkNIb3I4SmpTQ2hTOGFPRWo5bUo?oc=5",
+      "date": "2026-12-15",
+      "status": "신규"
+    },
+    {
+      "title": "Eight states sue Trump administration over deal to cancel offshore wind lease - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcWZyR0t1LU9QVTB0c1VnMjRnUXhqR29yLWZBMklkQ3R5X3FYNWJoYlJSakM5MFdzd3JBOFNqVmZXN2taR1NGd19KOHNRaDZ4LW42Snd3allnUjVDcnA3ZTFuRVdtdlpRUGdqdjRIdkNpSk9rZnpITVh0aV9WSlNCMnY2X1ZDMXFGVFlUNTM4WWpYbnlVN3E5Qk5kRWUxNHAxZGdkbmxmOHN6QWFBMEgwcEc3WE5zWFpHQWJSVW13ZXFtUndZNjFv?oc=5",
+      "date": "2026-12-15",
+      "status": "신규"
+    },
+    {
+      "title": "Orsted tipped for success in Taiwan offshore wind auction - Recharge News",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdmpxZENJV2tqQjBXS3Bacy1UbHFTTWVDcGRLd0NmR25PZk9FNzFmcWdheUM0UF9lbG92Q3NIWGNQQmhTaWl4SWh5eS1ad00wSEpUMHBOODJCWmkyODY0YnVhZ200YlNITWFxd0FhMnFhWXRUbDZsQlZFZEZoOHBlaDdTNldTTHNHb3pETnMyWFc5MFBxTi0yVlNWVDl4OXZLbEE4eHlMZFRQQ1E?oc=5",
+      "date": "2026-12-14",
+      "status": "신규"
+    },
     {
       "title": "The Baltic under pressure: How should critical offshore energy infrastructure be protected? - Defence24.com",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMEl4T01QY1ZGWGlHVDV4cm40VEZlZGpJUkRXVE41QjRIUHRJSHkzeHpGb08wLVl0SkpVRGNqMmR2ODRBV29YQXNMaTI0LWE3S3lwUkdPUDJIY0FBVkk0T3BOMG1ueXJRV1lrWGRmOUhYSjBwYTE2U1prbW5iUjFvaFpHbnFjVnozWHhrenVrZGRQU2hWV1F3Zno1UENxeXpJa1JjZ2YwQXZjdVhqTW5UREVIblF2bXgw?oc=5",
@@ -3501,114 +3609,6 @@
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRWxQcHlqZ2pMTDlmS200cXZpdkFNa2FvSDMyRTRtMFVNYVRjZGxYZ1dvZWl2aGxHTHUxQnNKVlRWQ05yQWFOcUNDc0V3LVV1bmp0elZOdkY3WmNCTzRiNEIzeEllUTVnQUUyNDRLQ0hSMURfMVZJdDhETEktQnVxMGFySQ?oc=5",
       "date": "2026-11-15",
       "status": "신규"
-    },
-    {
-      "title": "Offshore wind saved a struggling New Bedford union. Now its future is uncertain - Ocean State Media",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOY3JQbjBfdzFYRzR5VDl5NFQwQlMzYktkNFJmaEZVYVZSTG8wUXF3X1B3bmd6TmhIVUlnT01ScnpEZEczWGZGeTNhdV9YTzhfT2lXWlVPaS1HR2ozd043QUtmem5OakxfSjF5dDMyVjExLXc5bjhqRm9KVHFxQld1TF9MZjlYelZfUHNfQzJHd0M5OHpHUjlaYmM1VzlNS3pZaTAzdmVjTG1TMGJsajhVZ0xiYk04Y211TjNJV2VmUXd1ZkcwYWs4dEJQRS1XdWNlUTBVQzl0eXU?oc=5",
-      "date": "2026-11-13",
-      "status": "신규"
-    },
-    {
-      "title": "Massachusetts, Nova Scotia seek input on offshore wind cooperation - Renewables Now",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOV0I0RGd0eXNkSU4yOEg2ZE84LW5RbmR0Zm1ScFMyVkFOTXh0cVFsbmhScmdBcEZheEE3SjVER2F2Rkhxb2h2czJCbTkzbXVmallfMGZjTHlBNllyV0NPMWs1Qm4yR3dfQWhtY2JpTlNCSU96am9DRV9RUnk2UkVicWZXQXpmRFJjenVlQ1p6MGlVRlk5MUdFV0hhbXhBUzV5cjd5bTlGaDc?oc=5",
-      "date": "2026-11-13",
-      "status": "신규"
-    },
-    {
-      "title": "Nova Scotia, Massachusetts Explore Joint Offshore Wind Power Developments - Brazil Energy Insight",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPa3lxR1pBQkxRcU5hZVV5QktyaHluTVR3UUJUNElZNWhJVkFoRUJILVJpbDV0ZjZ6NEVkeU9DWnViNnVtbzhESDVPVWZ2QUpWSm90NjJGUmZ0aUhFVS1VZXBVajQybkJkNGFheUdOV3RxR0tGaHJ6aDZlR1RzcjNkdFBRVTFCTHp1UzNyc0JudmJxWV8yZmgwMzdCS2RyTEFFTW40N3lHNVZ4UENOZE1aNlY5dzh5SnM?oc=5",
-      "date": "2026-11-13",
-      "status": "신규"
-    },
-    {
-      "title": "Offshore Wind Power Cable landfall Installation Using Horizontal Directional Drilling to Minimize Environmental Impact - NEC",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNnkwX1Z6NDdsanlSX0ZETGZzSjNyNG14bkxxV29RUWhVbXA4dXdrZUNwVE9GTVV5Z2F4R1NKbUxmMENTeHpSa2pSWl9xSE9hX1pscDhvUDc4c3gyb25pdGs1bmo0Z0JsRXk1UGJBSlhNT2tMNTZ5OVM2ZkhGUm15MGF4OA?oc=5",
-      "date": "2026-11-12",
-      "status": "신규"
-    },
-    {
-      "title": "Mass., Nova Scotia seek ideas on offshore wind power - This Week in Worcester",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9EeW1wckdBcDRkRTJQV195a0hTaG5LZ2ZsbDk4ZjNIRjZWNEZYMTVPV19GRXNrbGZST1VmUDdhRlhFNmtEWVAwQklyTHRNVURUWTBEd2xWR0p2Q3MwcTFXN2dFM2pLSW1DQWZEMmZVak00OC1rcFE?oc=5",
-      "date": "2026-11-14",
-      "status": "신규"
-    },
-    {
-      "title": "Massachusetts and Nova Scotia explore offshore wind and transmission opportunities - Windtech International",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNclVoTU44aGQ2SGZnSkg1YXhFUjNseklkeXkwM01rSUdfeGJCSVhONmtMWXZIUGlvUGVJeno0RFI1a2U3R1A5YmNCRmVLekpBNFQ5OVFvRjItVWoxeVRuMlR4THFudEN1Y1dySHY2SllHbmhPSi1QY1NXekloNHFFSlZZMnBVaHQtQ2tsS29ueWg2dk9LQmJHcm9YOGY2Ni1GbE8zbmRpX25BRmU2eV9GT0hRZlV1akN2ZWUzeGtiQUY3VkstdG40bW5PUHhHeFNQ?oc=5",
-      "date": "2026-11-14",
-      "status": "신규"
-    },
-    {
-      "title": "Massachusetts, Nova Scotia Explore Joint Offshore Wind Energy Opportunities - Offshore Wind",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSl80NWtYQ09VTVM4ZzJ6TlBYbmFORzVRV2JVbHkzR1hVdkRmeC1PMzhmcWZYVng4MWpwTnltTldYTWo1cmZJTnZYZzdMTHptcUE4TTdTaTNucXpkT0VMZDFEalY5QkR4LWlJTHhKS2FiZ0JoUXBsdVJJOWtTbzRpSGEtckg1cGdEZVRBaFY1WTdXQW1Sb0JldnJSbU1qR3dHUVhDNVJ0NUJ4ZXNzbE45ZFNlNDA?oc=5",
-      "date": "2026-11-13",
-      "status": "신규"
-    },
-    {
-      "title": "Offshore wind offered a ‘limitless’ future for CT. Trump scuttled the plan - CT Mirror",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWVJKWlNjcGRrLTNaZ1lkRTlZVHVQTmg0YWhXOVBtVjZkUnVfRUdkX1pmSzlNYkc4T2t3clZCRGIxMy1XM1FpSFhYZm9Zc0NweXNXYVJ5djFRcVZQX2hmNC0xQjlXU3hIdGhodEdCTGwtQkt3NUg0VEFVRkk0RU9CRQ?oc=5",
-      "date": "2026-11-13",
-      "status": "신규"
-    },
-    {
-      "title": "Managing Offshore Wind in the Face of Uncertainty - CleanTechnica",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMHdJNVFjZkNWbUxiUm9TN3JlU0ZhMnJaWUh1N0NZcUpkMGpGVXFBZV8xR2FIRV8yZjgzZTEzUjIxMy1oeXRyX0hFWFVKWTQ3X25kZWRMWURpY1NUR0J4LTBvamdmS2RTMWp1Y1hERGE3VjdSVWlnVWJWSi1rVGlLRHVkUVQyWVRPM3hBdkdpbVk?oc=5",
-      "date": "2026-11-13",
-      "status": "신규"
-    },
-    {
-      "title": "Finland prepares new wave of offshore wind auctions – with no state aid - Wind Power Monthly",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPX2lzMnAzVEsxVUZNaW16LVp2MmFvTzF5UmV5Nms0Ymc0Tk10b1owdWFqNlhXU2N5dWx3ajlwdU52SVVLSzJVVE5CeXNpTzFZVkg0TUFBTmJyaE9PWHJPZm1yb2VTaGVZN3JNQzd2Mms3eGJGZzYzdkRhZnF3SExvX1BQNGtDZWF2X2ZqU0cxNmc1NVozZFYyZHF3Y0YzS1ppRlNyN2dGRTNrZXVBTi0wTW5TNGxVbXhnMGFaaA?oc=5",
-      "date": "2026-11-13",
-      "status": "신규"
-    },
-    {
-      "title": "After $211M state investment, New London’s offshore wind ambitions face uncertain future - Hartford Business Journal",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOY2VkUzlxOWh4NC1EXzJjT3F6RktwOGppbU10MGZScnNrOTE5YkNsbFUxN0pQQnFrNW5IN2dDY2I4OEVOcHZLSXEtMHF2dnYtMVJ4Y3UwaVVKb2FqVDQ2Y0liVWRLVFpRcWFjOUd3V0RVb0hMTm5CMFBES1VyVkdDeEhyVTFxTUdLdkJmdG1vbVMzU0k2M0J4eUFKZlVGelNnMnRMQjkzT3Z4ZVZDZjc1UVdRbzlXREtFOExNRXB2MEE?oc=5",
-      "date": "2026-11-13",
-      "status": "신규"
-    },
-    {
-      "title": "Fishermen’s offshore wind work drying up - The New Bedford Light",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5HZ0ZsNG9QMUxNMkl2QUo0YTR2YVlQcWpjakIzWVBWTWdSSDN6UlVUcnBHQlZoUGw4amROMHNXMEFyQ09qNDI5S3N1QnJWeVVaMGVlUFV0NlpjMjZSSjNkQzJFd3FVMEZpTGRucE91b0dkb0ZnN3o4?oc=5",
-      "date": "2026-11-13",
-      "status": "신규"
-    },
-    {
-      "title": "The Offshore Wind Industry Gave Him the Well-Paying Work He Needed. Then Trump Gutted It. - ProPublica",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSzcteUw3UWNfV3QtYXpaMkRxdDVXa2tGc1VJelRYUGU0NENXWTJDY2ljUVhxQ3JXaW5vb3NFejJRMnFPSXd1SFNoWHZITFBiZEY5NVNoVmh0cVRVWjRETXl3c2lodFlIZTdtOXc1Q09iYzJRLUhNZ2pzbGhMdk44Umd6dWNuN21s?oc=5",
-      "date": "2026-11-13",
-      "status": "신규"
-    },
-    {
-      "title": "Don’t listen to Trump. SLO County wants offshore wind and its jobs | Opinion - San Luis Obispo Tribune",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQ0lrNFgwbVlYbHNyWENZM01MUzBtN2ZGTXFQd2FEa0VxSmxIekt6SkZuUkV3SjNtc2JGc21uejJfa1Y5eDVHT3ozY293SHk5S19KWFFGRnlZOGNsVWpzR0Q5Mk82MF9oNGJmQ2FoMDQ1bHJub3RHMVdUSTRxUGdaM9IBgAFBVV95cUxQd2lEcTJ5a0tzV1dxc0lFUDB4dm5VTXNsT3kxblNPcG5FYzhxZWowWUxyV1hRdFgzOXd4WFJYS0R2TWlHV1VxaTdDR185VVVLYlFfWXZWVDdQbzJkTWVsaHM1MkcwTzU0R2xzZWRPUXR1c0lKSGdoQjY4R0JyZE9SVA?oc=5",
-      "date": "2026-11-12",
-      "status": "신규"
-    },
-    {
-      "title": "Nova Scotia and Massachusetts team up to explore offshore wind energy - Yahoo! Finance Canada",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRnd1eUN2RURIc05OMFcxVjBaSGN6QTl5OTNnVmt5QzVBcWtYdHlyZnBjb3J5aGs1ODZ0TmZYb3lFcFhfYks0bFUtaE5SSDZVZzlCbnd1c1I5c3dGMVR3RHVqWGdEUTg4YlZvQUQ2ejA3V2hRalpzWlBOTm5qZ25ZY1RMRFI0LVV0QWVLa2dDWW4?oc=5",
-      "date": "2026-11-13",
-      "status": "신규"
-    },
-    {
-      "title": "Vineyard Wind and Revolution Wind Reach Complete Buildout - The Vineyard Gazette",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMGdxSnJRbUxrUW9kYU9qZ1dILVppaXdZTVQ5SnJ4VmJWN1BOQTBnVjMyNU5VZm5qT3FtVUVjMFhwc2xYQnh3UDY5Z29uUmpXRWVScHBYcktmMUdmOU1FaUFmZGRBQ1l3NXVKQkZIV2JTZkpGUWpyUDVXSnliSndTRWFfQzI3RElzcXZMX2c3WWlYOG4xRXV5VnZxV0NMVnlSXzdDTQ?oc=5",
-      "date": "2026-11-13",
-      "status": "신규"
-    },
-    {
-      "title": "Taean Wind Power signs major supply chain deals for 504 MW offshore wind project - TGS | 4C Offshore",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQzBzd25ONjV1SHMtbWxBSDZsa0hwV1ZPUWZjUlVPc3IwZEItZ1JwMGVJRlNqMVM3WEV3bXFnSjh6RGlBS3pHSXFTOUZMNkg4a21Ka0o5OHE3d2NCSWIwNEd0VFRUTmp2RTBCQjRabHZFNjdwajFsTGNnSldMRkFwbU1FeDFneE1oa2ZmcUc1WU1Yd0sxQkozc2Yxc3R5M0JBMjd5a01mWHF1MGJDSjFnbGVIUDVNa2pwNUpNdTVB?oc=5",
-      "date": "2026-11-12",
-      "status": "신규"
-    },
-    {
-      "title": "Massachusetts advances wind energy partnership with Nova Scotia - The New Bedford Light",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZG9VU3JFa19kNFk0UFgxaTE5S21uQUdyTlVxQVRYRUg0bUlLalpIU0tlOFFsRUJJV0lTTnlnVGVCR1ZWS0FQdUFoMUVJeGtzM2hoTWhmV0pQZFc2Zmdjb3duNzZhVG0yU0RRSXBOa2lyX2xBQk1WZkVTZ0ZYUzVSNW1LVlJ4ZVNzLWZBRDFUU0JITWZMckFB?oc=5",
-      "date": "2026-11-13",
-      "status": "신규"
     }
   ],
   "trend": [
@@ -5161,10 +5161,15 @@
       "date": "2026-12-14",
       "domestic": 11,
       "global": 6
+    },
+    {
+      "date": "2026-12-15",
+      "domestic": 16,
+      "global": 18
     }
   ],
-  "latestReport": "\n<!DOCTYPE html>\n<html lang=\"ko\">\n<head>\n    <meta charset=\"UTF-8\">\n    <title>신재생 에너지 산업 동향 보고서</title>\n</head>\n<body>\n\n    <h1>신재생 에너지 전문 분석 보고서</h1>\n\n    <h2>주요 이슈 요약</h2>\n    \n    <ul>\n        <li>\n            <b>해상풍력 개발과 지역 어민 갈등 (국내)</b>\n            <ul>\n                <li>국내 최대 김 양식장 등 어업 구역과 해상풍력 발전 단지 입지가 겹치면서 어민들의 생존권 우려와 반발이 거세지고 있습니다. 민관협의회 출범 등 소통 노력이 이어지고 있으나 법적·제도적 보완의 필요성이 대두됩니다.</li>\n                <li>관련 기사: \n                    [현장]김 양식장 한복판에 풍력발전 수십 기…“눈 뜨고 생업 빼앗길 판” / \n                    [르포] “해상풍력이 바다의 조류 바꿀 것”…고흥 김 양식 어민들 뿔났다 / \n                    [현장] 국내 최대 김 양식장 덮친 해상풍력 딜레마… “김밥용김 씨 마를판” / \n                    \"63빌딩이 바다에 쭉\"… 김 양식장 한복판 해상풍력, 새 법은 못 닿는다 / \n                    [르포] 김 양식장 어민들은 몰랐다, 그 바다가 풍력단지로 쓰일 줄은 / \n                    경남 남해군, 해상풍력 민관협의회 출범\n                </li>\n            </ul>\n        </li>\n        <li>\n            <b>차세대 풍력 기술 및 친환경 선박 건조 (국내·외 기술)</b>\n            <ul>\n                <li>풍력발전기가 생태계(박쥐 등)에 미치는 영향 분석부터 중국의 20MW 부유식 실증기 연계, 일본의 부유식 해상풍력 대량 시공 연구, 스웨덴 엔지니어들의 2배 블레이드 부유식 풍력 설계 등 기술 고도화가 빠르게 진행되고 있습니다. 또한 국내에서는 한화오션이 친환경 풍력 보조 추진 LNG선을 건조하는 성과를 거두었습니다.</li>\n                <li>관련 기사: \n                    풍력발전기 초음파 실험서 박쥐 반응 종별 차이 확인 / \n                    한화오션, 日에너지기업 최초 풍력 보조 추진 LNG선 건조 / \n                    중국, 고정식 해상풍력 단지에 20MW 부유식 실증기 연계 / \n                    일본, 부유식 해상풍력 ‘대량 시공’ 연구…해상작업기지 구상 / \n                    Swedish engineers complete the basic design of a two-bladed floating wind turbine for a proposed 20-MW Australian offshore project\n                </li>\n            </ul>\n        </li>\n        <li>\n            <b>글로벌 재생에너지 시장 확대 및 인프라 보안 (해외)</b>\n            <ul>\n                <li>중국의 해상풍력 성과가 G20 국가들의 기준점으로 작용하고 있으며, 애플(Apple)이 독일 EnBW의 해상풍력 프로젝트 전력을 구매하는 등 민간 기업의 RE100 달성을 위한 투자가 활발합니다. 아울러 북해 등 핵심 해상 에너지 인프라 보호의 중요성도 강조되고 있습니다.</li>\n                <li>관련 기사: \n                    China's offshore wind triumph sets the bar for G20 / \n                    New England’s offshore wind dreams stalled. Can Canada help? / \n                    Apple Buys 100 MW From EnBW's He Dreiht in First Offshore Wind Deal, Adds Brandenburg Solar Contract / \n                    The Baltic under pressure: How should critical offshore energy infrastructure be protected?\n                </li>\n            </ul>\n        </li>\n    </ul>\n\n    <h2>기사 목록</h2>\n\n    <h3>[국내 이슈]</h3>\n    <ul>\n        <li>2026-12-14: <a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE5LRGlnZTVqbzUzR0cwa3I2REcwUzBIVkp6dW5DZmN1VnFBME9jeUc1LXVadzRfaWhnU3BocTAtVVBzRmdvcXluQ0NUX0JxWHd3aDN1U2MyT28yMlItWVhzQkQ4YzlEMnNMMEhPWA?oc=5\">[현장] 국내 최대 김 양식장 덮친 해상풍력 딜레마… “김밥용김 씨 마를판”</a></li>\n        <li>2026-12-14: <a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTFBQTTVjR1JrVU5nUVA3NjBrbjJpbE1yNDR3aGxTRGw4azhxUUZNbmpJdFFRNkNfbGhweUcyUmtsZWtGQkZ4MDg3NmVkTVZ5WmNxT3FCZnZnVENwZzFsVVNRM2tSQmp0ZEd1NVhuVUtn0gFzQVVfeXFMTlNtN3JhUkFRRk1zYnlUUjhsVTYtOThnNUVjbG5uakgxNFNfZW82bmVTaVZJTzlhaDUwSG9NdEIxVW9HRGM5ZTFhSGc2dG1haWxkeHd5Ym0xRThvS1dJbDVXc1JpN2dkSDRucDF5eFFEQ1lXdw?oc=5\">\"63빌딩이 바다에 쭉\"… 김 양식장 한복판 해상풍력, 새 법은 못 닿는다</a></li>\n        <li>2026-12-13: <a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE9YWGthOWxrQk5SVjg4RzJIUlpLSHRDUTA3RXRETC1SY0p6dnRjQkREMnR5cTJnM2daN0lGa29nX2lwZVZ0R3FrUnhDaU1aTHhXMEJWLXEyamJ3enpneHFHRkNyMTNtQQ?oc=5\">풍력발전기 초음파 실험서 박쥐 반응 종별 차이 확인</a></li>\n        <li>2026-12-13: <a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE40Y0Z6R01VSDdNMmhRT3M3UWk4YmU2M2ZJeVl1NF9YaFBiZktLdWRlUmtoLXZ5YnNLUnNEU2FhMkRKYnRWMHFJV0dpaHlueGZLZE4xb1R6ZE12QQ?oc=5\">[현장]김 양식장 한복판에 풍력발전 수십 기…“눈 뜨고 생업 빼앗길 판”</a></li>\n        <li>2026-12-13: <a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE9VNG1WNFFXZlU1T0p5UEZNdDlpVm1MeWp3b1oxVUJUY3Q4X2czSGFYdi15V0RSd2p1d2FhVVNRQlVZWjIxUmczVmpQeE9zREFJczRiSUs2WUg4RW8?oc=5\">[르포] “해상풍력이 바다의 조류 바꿀 것”…고흥 김 양식 어민들 뿔났다</a></li>\n        <li>2026-12-13: <a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ObDhCY2RnRnVKRnBRMG9ERm9hQmdJSGoxTzN3N1BDWlpwcWkyVHRjbENhTWExOFgwdjhYX2ZMMGVJZGYtdklrcFFlN3VZU1Z5UUZRaXhrS2ZMY1QtN2xGZVdtbw?oc=5\">한화오션, 日에너지기업 최초 풍력 보조 추진 LNG선 건조</a></li>\n        <li>2026-12-13: <a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9SbDdFMVkzSGxhWHk2d0Q3VFpkS25oZHU3ZjRyOERZU3F3MFJSTWlnR0Q2YXZJei1OdmRLeGZjMTdZdE9QMml3by1vMHQ4NFZMWFJVQ01aSzJ5N0ktUkNEWWlZNHhjaHPSAWtBVV95cUxQQzRnNzN3VHBmSUI1Rk5mM2lQWmJZWDYtVWhhZmI2MnQzc05OaVpEVTEyMEVjNGRPbHdUUG82NEtWYkNtXzNhZXFySVVQTm9UX2lHa08wOF9OeTYyZGd2OWZuRzN4WWUtVmZBTQ?oc=5\">[르포] 김 양식장 어민들은 몰랐다, 그 바다가 풍력단지로 쓰일 줄은</a></li>\n        <li>2026-12-13: <a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTE1qelVXckJkcWNhRTJTVlZoVldxbUFpZDNycUpQTkNUSzRSbDc2eFhJUEFXV3pBNWl2RUpSMXozNEV6MERwWVMzeUg5U3FSMG95aEhGTThSeHBicWhUbGxzdlRUVjdDMnJKVG50NmRmNTV3eTA?oc=5\">중국, 고정식 해상풍력 단지에 20MW 부유식 실증기 연계</a></li>\n        <li>2026-12-13: <a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE1MNEFZOE5KN2hMckEtQWR1LVdsMHJWRWszSmRsdjN0S3ZuTGxoZEZBaFM0NXBqXzFBbVVJWFV2NjgyLTJZVjNQdmYwdHB6YUpRVUpub0VhOGV5cjRoaF9lRmRReWE4SUhpS1E?oc=5\">경남 남해군, 해상풍력 민관협의회 출범</a></li>\n        <li>2026-12-13: <a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTFB4RlhFNXFodnJSZGtJaDBqYXJ4NzFrNDFLc0N6d2JsanJuZUFTVVMwRjZFeXhqSUM4NXJJLVNWQVYxRUJHelJmb1ZiLUltNWtQdi1ITjRaam01bWFUMkJVVnMxMm1HbElzTkVRNU9hTGMzelE?oc=5\">일본, 부유식 해상풍력 ‘대량 시공’ 연구…해상작업기지 구상</a></li>\n    </ul>\n\n    <h3>[해외 이슈]</h3>\n    <ul>\n        <li>2026-12-14: <a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE4xWnhzMkxJbWJEOU1CY0hhejl3aGNBMl9NTGM5eFJRN0FRc29fbTBkb3JCR3FpN2gwRVRMMkhYVEYzNHRyQmwtejNsU081Ql9PZTNoeFNvM25jRE9keUJNelFTNEJqdw?oc=5\">Apple Buys 100 MW From EnBW's He Dreiht in First Offshore Wind Deal, Adds Brandenburg Solar Contract</a></li>\n        <li>2026-12-14: <a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE1mSk92NEdVTWxJVGFkRHdHMld2OUVrcE5BVEFNREVDR0stbFI1NkMwcUlxWXM2bHMwSGwtMWd1TUJNb2hrRmNpNDIwRmFFUXNEME1taDlGNlJabE5NTVNGR0xmVXJ6a0YwbGZnTHp3MmE?oc=5\">Swedish engineers complete the basic design of a two-bladed floating wind turbine for a proposed 20-MW Australian offshore project</a></li>\n        <li>2026-12-13: <a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZzh2SXlSZmkxMHFiQWtJRkhtWHJfbnlwWmVUdFZVZE9mLXBheGNwZWYtT2NFVzBLQUsyRkRxM25RSEloNDJOZGp6WUdVVXBvelRsVGdzNHA1UUVKYVlWaU9oTDIzWHJpSGY4dEhUX0xJMXNHMXdGOU1VbE5IMHNjb0J0VXppM05UZHFVYnVEdTQtTkdfNERKUEItSFZnX1gyX1V4SGt3NTBiTUU?oc=5\">China's offshore wind triumph sets the bar for G20</a></li>\n        <li>2026-12-13: <a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxNMVZObVhsdGM3V0Jlb3ZGR2V4WmRaU2c2TVFrNUM0N2h0MG80NlZPNFBvbnVRbC1XZlZKZVI2VlNWeWlCUk1wTzhzZU5KZnlNYlhKeDFyaXFGbW8ySkN4MW55ZDNFdUhfT3NyUUpFQjlPd3RsX25OaldFRzZsMGdVLThVV3VKSVNXb2l0dTY5MVplUFVNVWoyS2hXOE9iclE?oc=5\">New England’s offshore wind dreams stalled. Can Canada help?</a></li>\n        <li>2026-12-13: <a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMEl4T01QY1ZGWGlHVDV4cm40VEZlZGpJUkRXVE41QjRIUHRJSHkzeHpGb08wLVl0SkpVRGNqMmR2ODRBV29YQXNMaTI0LWE3S3lwUkdPUDJIY0FBVkk0T3BOMG1ueXJRV1lrWGRmOUhYSjBwYTE2U1prbW5iUjFvaFpHbnFjVnozWHhrenVrZGRQU2hWV1F3Zno1UENxeXpJa1JjZ2YwQXZjdVhqTW5UREVIblF2bXgw?oc=5\">The Baltic under pressure: How should critical offshore energy infrastructure be protected?</a></li>\n    </ul>\n\n    <h2>산업 시사점</h2>\n    \n    <ul>\n        <li>\n            <b>주민 수용성 확보의 중요성 증대:</b> 국내 해상풍력 시장은 어업권 침해 문제로 인해 초기 기획 단계부터 어민 및 지역 사회와의 실질적인 소통과 상생 방안 마련이 사업 성패를 가르는 핵심 요인으로 작용하고 있습니다. 제도적 보완과 투명한 민관 협의가 필수적입니다.\n        </li>\n        <li>\n            <b>기술 혁신과 친환경 선박 수요 연계:</b> 부유식 해상풍력 실증 및 대량 시공 기술, 고효율 터빈 개발 등 하드웨어적 혁신과 함께, 이를 운송하고 설치하기 위한 친환경 선박(LNG 보조 추진선 등)의 수요가 동반 상승하고 있어 관련 조선·해양 플랜트 산업의 수혜가 예상됩니다.\n        </li>\n        <li>\n            <b>글로벌 RE100과 인프라 보안:</b> 글로벌 빅테크 기업들의 직접적인 재생에너지 조달(PPA) 계약이 확대되는 추세이며, 해상풍력 인프라의 규모가 커짐에 따라 국가 간 협력 및 해상 에너지 안보·보안 체계 구축의 중요성이 한층 부각되고 있습니다.\n        </li>\n    </ul>\n\n</body>\n</html>\n",
-  "lastUpdated": "2026-12-14",
+  "latestReport": "<div>\n    <h2><b>신재생 에너지 산업 분석 보고서</b></h2>\n\n    <h2><b>1. 주요 이슈 요약</b></h2>\n    <ul>\n        <li>\n            <b>글로벌 빅테크 기업의 재생에너지 조달 확대 (RE100 가속화)</b>\n            <ul>\n                <li>애플(Apple)이 독일 해상풍력 발전소(He Dreiht)와 첫 해상풍력 PPA를 체결하며 기기 사용 전력의 재생에너지 전환을 가속화함.</li>\n                <li>관련 기사: Apple Buys 100 MW From EnBW's He Dreiht in First Offshore Wind Deal, Adds Brandenburg Solar Contract / 구글 이어 애플도, 첫 해상풍력 PPA 체결...아이폰 사용전력 재생에너지로 / Apple signs 100 MW power contract with Germany's 64-turbine wind farm</li>\n            </ul>\n        </li>\n        <li>\n            <b>국내 해상풍력 시장의 입찰 판도 변화 및 금융 협력 활성화</b>\n            <ul>\n                <li>하반기 해상풍력 입찰에서 CIP 프로젝트가 대거 이탈하며 입찰 구도에 지각변동이 발생한 반면, SK이노베이션 E&S는 전남해상풍력 2·3단지 금융협력을 체결하며 자금 조달에 속도를 내고 있음.</li>\n                <li>관련 기사: 하반기 해상풍력 입찰서 CIP 프로젝트 1.4GW 대거 이탈...입찰 판도 지각변동 / SK이노베이션 E&S, 전남해상풍력 2·3단지 금융협력 MOU / CIP 입찰 불발··· 하반기 해상풍력 입찰 경쟁 구도 급변</li>\n            </ul>\n        </li>\n        <li>\n            <b>해상풍력 개발에 따른 지역 갈등 및 어업권·환경 이슈 대두</b>\n            <ul>\n                <li>국내에서는 대규모 해상풍력 단지가 김 양식장을 덮치면서 어민들의 생존권 우려가 제기되고 있으며, 해외에서는 해상풍력 단지가 조류(바닷새) 생태계에 미치는 영향에 대한 우려 목소리가 나옴.</li>\n                <li>관련 기사: [현장] 국내 최대 김 양식장 덮친 해상풍력 딜레마… “김밥용김 씨 마를판” / Offshore wind farm could wipe out tens of thousands of seabirds, charity warns</li>\n            </ul>\n        </li>\n        <li>\n            <b>미국 정치 및 정책 환경 변화에 따른 해상풍력 리스크</b>\n            <ul>\n                <li>미국 내 일부 주정부들이 행정부의 해상풍력 리스 취소 조치에 대응하여 소송을 제기하는 등 정책적 불확실성과 법적 공방이 지속되고 있음.</li>\n                <li>관련 기사: Eight states sue Trump administration over deal to cancel offshore wind lease / CT Sues Trump Administration Over New York Offshore Wind Project Cancellation</li>\n            </ul>\n        </li>\n        <li>\n            <b>글로벌 해상풍력 프로젝트 진척 및 인프라 투자</b>\n            <ul>\n                <li>미국 뉴욕 지역의 대규모 해상풍력 프로젝트가 첫 전력 생산에 돌입하는 등 실질적인 인프라 성과가 나타나고 있음.</li>\n                <li>관련 기사: Another US Offshore Wind Farm Reaches First Power / Ørsted’s generates first power at 924 MW offshore wind project in New York (US)</li>\n            </ul>\n        </li>\n    </ul>\n\n    <h2><b>2. 기사 목록</b></h2>\n    \n    <h3><b>[국내 이슈]</b></h3>\n    <ul>\n        <li>[2026-12-15] 태백시, 풍력 이익 시민 삶으로…‘태백형 기본사회’ 확대 나선다 (<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE5GQVNaeS1jR18ydjdoQVlDcmV3bUt1Ym1ub3lxVWl2T2RBSUJJQ1IyMUdabzNYd1ZEZjYydlB0ZjBnOHNjajZhSFBndHJOemxkb3k1ZXR1WFFYbU0?oc=5\" target=\"_blank\">링크</a>)</li>\n        <li>[2026-12-15] [중화학 ON] SK이노 E&S, 전남해상풍력 2∙3단지 금융협력 MOU 外 (<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxNV2hsS3FsZ3phSnc4TjR4d1ZxNjV1Wnoyd0dEZ2phU08wdS0xZlRSdW1vV1Ffbk41Wlloek0tMTZFeGhTaXU1clFGLV8xNl9CVWpCakNqdGJiaUNfU0lCbnkwLWdtelBkcVhBbktUNnFJUldmSkI3Q3hOUnNuU0lLWUNubXNLOGphd3NpLWNDQQ?oc=5\" target=\"_blank\">링크</a>)</li>\n        <li>[2026-12-15] 재생에너지 지중화 31조, 해상풍력 지원 2조… 고삐 풀린 ‘예타 패싱’ (<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxOaW9sdHRBdUVPZFhnbHhaNzc5NnI0dHJKWllCVEgtV3IzNWxRdlVsTW9jclloRWppTnFUaEI3bEl4TGI0Y2JtN21iTEFBRlFVZHlDbFdFYWJTTnBEbmlpQUl1aWJKWFVoZ2FZZjlqNndFNXcxcFhXc2todDZyOGRITHZoFnl6T2RFcHRGaTl3?oc=5\" target=\"_blank\">링크</a>)</li>\n        <li>[2026-12-14] SK이노베이션 E&S, 전남해상풍력 2·3단지 금융협력 MOU 체결 (<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE1LOUtLYUdvVlVMMU0yMjVZbS16RjZCMEU0UkZRS1VXS25kS21lal9hcWJaMmoyMEN1X2hCbEpyak1MeG1lc2hMQWUtOGdxWERvVDNGWVhVcWx1SWt5elpxek1VTWs?oc=5\" target=\"_blank\">링크</a>)</li>\n        <li>[2026-12-14] SK이노 E&S, 798MW 전남 해상풍력 자금줄 풀었다 (<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ld0JzcUtLYWNTN3pXa0dBRF90am96UDF5WFlNRWsyeDZsbEhOYVRXczRfMU1VRU5wMzhEckNOaEtFT1c5S296amlNWjVLVE5ycnRvTWdsYWlESUVMSGc?oc=5\" target=\"_blank\">링크</a>)</li>\n        <li>[2026-12-14] 영덕 육상풍력 17곳 사업비 약 2조원…주민과 수익 공유가 관건 (<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE02aWZ3ZEdLc3BTZXFIYUlKck9vYTJ4bXJDZkMyMVphQUdoMFFoUm9HSkl5a1FZODBxSHVpU0V3amNGUzgtWVdUeC1hUTBVNGRFSDBZb1lLQXkzTFExc2xndEFtcV83TVNEWC1nSHUzaw?oc=5\" target=\"_blank\">링크</a>)</li>\n        <li>[2026-12-14] 구글 이어 애플도, 첫 해상풍력 PPA 체결...아이폰 사용전력 재생에너지로 (<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTFAyOWRSaXNZQ0MtQVg4U2h4dzFnclVPdGVYdDdyVDJZNGxMQUs5VFF0WjkzVlFjMG5Rc2hLZmQ0RmE1ak5QQ3o0czBYNkNBaXEzM1d2SldPQnpKaVdDRTFCWENqRUVsaV80RHc?oc=5\" target=\"_blank\">링크</a>)</li>\n        <li>[2026-12-14] SK이노베이션 E&S, 신안에 해상풍력단지 추진 (<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxPdGxsN3lySjQwTUJGOFVaWUFiUmdRRXlURktad21mOFNPVmtKblVWUF9DMDRyeFVJZzRURDZHZWIxTjFkY0U1ZGxiSC1ETUx0U0hyVnpNR3ltNGhPcEk5Q2xRRVQxV0FxdUFuY0lhM1BsSndqTjllVF96aktuczlLWTJMRVhWVTgyTlN3RVNB?oc=5\" target=\"_blank\">링크</a>)</li>\n        <li>[2026-12-14] 대명에너지, 베스타스와 '곡성 천지 풍력터빈' 공급계약 체결 (<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTFBxRjU2NUJlWThKd3R1UkRGWWQ1akZncEU0T0VLYW9veXh3QTI3Nkdtckdmek9PWHRwLVJjVlhNQjQwS1VYYXF0RWtocmdfSF9FWXN2RTFVYWJHMkxYeFZGMWlzZw?oc=5\" target=\"_blank\">링크</a>)</li>\n        <li>[2026-12-14] 군산조선소 풍력단지 조성사업 '속도' (<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE4yZlZhM1BxeElPYkRWYnNtR2I4c1RLZjZRU0NreXBLdVYtdlJmeGtyeEJITGE4XzVwWXhpQnltM21NcWFlbERxYUQ2T2xTcjBsbXI1cGpPTkhDT2o3MXhfYw?oc=5\" target=\"_blank\">링크</a>)</li>\n        <li>[2026-12-14] 초기 비용 큰 해상풍력 항만…\"투자 회수 길 열어줘야\" (<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAzQXA2LThGcEpKTG9NQnE2QlhRMTVwR3E1MU9zWjBzZE5IMEpmUUxUZ05JZjZMOV9wVzQ2QTA4TmlZei1HbUR0Z0Fjb1RJMWVMVGo1d1ItRzZrV1pacTFIRlVtbnRZemc?oc=5\" target=\"_blank\">링크</a>)</li>\n        <li>[2026-12-14] CIP 입찰 불발··· 하반기 해상풍력 입찰 경쟁 구도 급변 (<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTFB6b2pOQ0xZTEI0N1d2aTI2QXkyMHZ2dmJGN05MR2EybzNyd0ZMRUItbjlUWkJfNUFYOTBpZ0E5bDlrSXJlWm11ZGlEcG5nMzVMVXkwZXNrd040VF8zZDlBa3gxVmctUQ?oc=5\" target=\"_blank\">링크</a>)</li>\n        <li>[2026-12-14] 씨에스윈드, 덴마크 자회사 생산 거점 통폐합…글로벌 해상풍력 위축에 숨 고르기 By The Guru (<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE5qbDQwQW0wTFp0OXJqWnU5NVl4cWxGaHdWQ2ZXMFlRWmFmajJkQnZ3aTVqZnYtVGZna2NIdDkzcjhzekF0OUl0ZnlFXzRmZU1mREVXUktCVVFXMVZ3bURTbnRwSm5BOVE3VE13NnFkdVI?oc=5\" target=\"_blank\">링크</a>)</li>\n        <li>[2026-12-14] 인천 옹진군의회, 해상풍력으로 섬 일자리·주민 소득 창출 모색 (<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTFBfQXZ1TGtOZmVEUkZjaDNPNVhoeVRvUmlndnJSUDF2Nk9ZakRzaEZTeC1SUGVYd0t6cldKd0pIb25ib3c2SURYbW1hZFhuU3duMWJUWDk4bUFUSnhON1dUektycnhLcmxSSzB2dDlrRQ?oc=5\" target=\"_blank\">링크</a>)</li>\n        <li>[2026-12-14] SK이노베이션 E&S, 전남해상풍력 2·3단지 금융협력 MOU (<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ObmRGRFVhUmJDa1VjQnFCQ21zcm9nbzVBSExBRlBJQV9iZ1hCMHVySXpOU0RHLVM5NnlQN2t4cmtROTFmOUt0Nk1iQnZ1NDR1cjdIbHBpVE1pTFXSAWBBVV95cUxPUUJnaGZNeUVRSmp5cFYxdVJkck5lc25uZ241SWl5Tlpvb29WWDRHQWtXNGs5MVNoMFNad0R1UG4zM0ZKb2NRMGd4VWZfQnVMRWk3TU03SzFta3hpTk1zdGI?oc=5\" target=\"_blank\">링크</a>)</li>\n        <li>[2026-12-14] 하반기 해상풍력 입찰서 CIP 프로젝트 1.4GW 대거 이탈...입찰 판도 지각변동 (<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE0zOElhTWl1aTJCUmdYaHZSTkdHdEhqSWZwSkk1aFB1V0IxTUhZS0szazRaLUNIS2Z4YkZISTRpTloxeVpDUzlJZUtzOXl5bkJmbEEtQkZTUHA1Y2UwcElTbzZPTVB4OTJ2WkpKctIBcEFVX3lxTE5DUFFYU09aN0VLRjI4RXVLQk1hOTJTenpLRXVJb3BfZ1ZROUt3a3phb2NCMnB3ZGlDNG5aMWVCeTNFelFuem1zckpsTy12UkN1SlE1LTh2UG5yUGhLRVZCWFJVRkx0cFBwRy1sMU1WdVg?oc=5\" target=\"_blank\">링크</a>)</li>\n        <li>[2026-12-14] \"63빌딩이 바다에 쭉\"… 김 양식장 한복판 해상풍력, 새 법은 못 닿는다 (<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTFBQTTVjR1JrVU5nUVA3NjBrbjJpbE1yNDR3aGxTRGw4azhxUUZNbmpJdFFRNkNfbGhweUcyUmtsZWtGQkZ4MDg3NmVkTVZ5WmNxT3FCZnZnVENwZzFsVVNRM2tSQmp0ZEd1NVhuVUtn0gFzQVVfeXFMTlNtN3JhUkFRRk1zYnlUUjhsVTYtOThnNUVjbG5uakgxNFNfZW82bmVTaVZJTzlhaDUwSG9NdEIxVW9HRGM5ZTFhSGc2dG1haWxkeHd5Ym0xRThvS1dJbDVXc1JpN2dkSDRucDF5eFFEQ1lXdw?oc=5\" target=\"_blank\">링크</a>)</li>\n        <li>[2026-12-14] [현장] 국내 최대 김 양식장 덮친 해상풍력 딜레마… “김밥용김 씨 마를판” (<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE5LRGlnZTVqbzUzR0cwa3I2REcwUzBIVkp6dW5DZmN1VnFBME9jeUc1LXVadzRfaWhnU3BocTAtVVBzRmdvcXluQ0NUX0JxWHd3aDN1U2MyT28yMlItWVhzQkQ4YzlEMnNMMEhPWA?oc=5\" target=\"_blank\">링크</a>)</li>\n    </ul>\n\n    <h3><b>[해외 이슈]</b></h3>\n    <ul>\n        <li>[2026-12-15] RVO Receives Multiple Applications for Dutch Offshore Wind Farms Gamma-A and Gamma-B (<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxOUmVqRE1kU1dRTWJ1cEZCZWR2TEJRRnVRaXh1WVktd0g0ZHU1ZGpkdmJnUmR6SVhna0l1WEtkeTM1YWptNkRtbEkwTjNXRXJCOHZqNlo0cnp5X3VRT1NKc3V0QW5seXJiUTljbVBFSWQ0WlV4aU81X0VHNG11NUFNOWJKbXZtVzJyVUlIREQzbEpSNEpuR0FRZnR4OHE5Y3ViWjZlUFlmekVJOGpEd1g4?oc=5\" target=\"_blank\">링크</a>)</li>\n        <li>[2026-12-15] Wind energy company contends EPA trying to ‘kill’ offshore plan (<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxPVTZsSnZWS1FsY1FYUFRNd2M4ZW1YdlpQN0pkRkU5eWlpMVFMQ19Jd2tJYnhycHVQd082STdkQUJKQmlGdVFTUXcyeFQ3d0hsUVBKaHF3SE9ydWdqUExzaDU0OTIxWjdPYU5KOW1yWXIwRUhZZ0p4VUpSODJSU2llN1E0cjdJN2owOEVwZjdB?oc=5\" target=\"_blank\">링크</a>)</li>\n        <li>[2026-12-15] Apple Signs its First Offshore Wind Deal to Power Devices with Renewable Energy (<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQ0FpUURtdENCRmJubVdkd1MxeFg5MmtyWGFad0g5ZHNCNDB2NFYyRDhraklWUFl2RzdXbkRKd1cwSkx2M1cwSndGaDhwaXJHWUkzNnRiTzJLc0ZZdjhDaVFwWHVFYTRqZUhzWEt5VzFRRmV2clNlcy1xUFRIRWtLTGtMb0tFaUdJT016dVl4Tzk5Um5oUG0yYjNJY2tFUDFqLU05LS0taFk?oc=5\" target=\"_blank\">링크</a>)</li>\n        <li>[2026-12-15] CT Sues Trump Administration Over New York Offshore Wind Project Cancellation (<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxQVUoydlRHcDBvYnA0bUp2aU9CaHN2VU1QWEFETW9CNFJia2NjWmVqaFF6Qy1UemlWeVRyaUpZSk9Oem5fOGtvMUJnQzkzeUQ4dS1ER25Zdm8tMmVzdzM0OVg2SnZOYWM0N1loWktPUHV6WXN2WG1laU1oMDFMaUx6Y3l5MVAzQl94NzRjMXpuOXdzbFdnTFJWb053TEN5T0FBY1VGWlJTTGI3N29zaHcyNHVET2Q?oc=5\" target=\"_blank\">링크</a>)</li>\n        <li>[2026-12-15] New England’s expanding offshore wind industry marks 10 years (<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxPMENXTHBmUF9pNFNNbm5ad1FBUW5rc0lVSXpLZVgtMXJvQnFaOURzS3pmT3dnOUZlNExVS0pGRmJPX2hyWVhvMXBwVkI5dEl0Vy10MEcxWEg3ZktoZFZBUk9HcWRCNGM1cXFrM05yYkNqV3pIQTNoanIxWjhlT3NIc01DVFRQTzJmRTVMOUNB?oc=5\" target=\"_blank\">링크</a>)</li>\n        <li>[2026-12-15] Power & Nature: A Conference on Accelerating Electrification, Offshore Wind and Grids with Nature and People as Allies (<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxNZjh1OUJmWXl1ajR5ZFhoVHU0Mm5ORVE4R3VXaU9FN2FjTXdhMDJmSDBkTVk2OVJ3MHpNal9GQ21qekFtUVU3TjFabWp6bG16eldfUDZQbFFaQnFORU1CY0FvN1BxU214NFJHcDRFWVU0cjUzYm9ldC1Wb09aMHM0QnNFRllZaDAxaG5kZjJ2VW1MVy1OX3cyd0hocGtJelRicWJ4bktObjA0ekFGOFJYRFU0V1RXSFk?oc=5\" target=\"_blank\">링크</a>)</li>\n        <li>[2026-12-15] New Jersey Offshore Wind Lease Suit Targets $1.1B (<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTFA0VkxEck15Y1NXVW1WTmlHUDJoNWtHR3J1emNPN1p3Qkw1QmRxcGR0THBBZ2NheXpXSFVFb2wtQjdYWFpsUTVabVM4aVNHMVpWYzFXUEFmX0JuZGE3NFp2M0dSTzg?oc=5\" target=\"_blank\">링크</a>)</li>\n        <li>[2026-12-15] Apple signs 100 MW power contract with Germany's 64-turbine wind farm (<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxPbFVHTXFZdDZHTnVUMjNYa0JYTzZCam5aT3pBVGpCdFk3enYwWl9GRHhwY3k1OGJnLXRJbG5qM0RoOVAtMEVkbVQxeXVXZUM0TVEya0NtMmhxSnpfb0JMQ1pOQUQ4QjBzeWdZajNfREsxSE1wOGtkLTIxMGlwcldSWGl4dw?oc=5\" target=\"_blank\">링크</a>)</li>\n        <li>[2026-12-15] Offshore wind farm could wipe out tens of thousands of seabirds, charity warns (<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxQRFJ4SUFscVkwZ3pvT1VSOEl5UlBZazJtUkZ2LS04VDdBeHVEdHl1YmZ3VWJSX2kzY0F2RTQwS2VRMkpGZFFoT2dtbWxhblhyOTlPeWNxcnF5UllUU2NBcDBHLXN1QWhOb0ZlTndUb0FwdURDa1FEZGNlbGdKLWM1NFhPWG5GeUtUaHZlbHlqbkR0UEZ6V25DUXE2MWdUSVF5VDBBU2tyU1pOZG9MaFZ0OENYY0c4b25sZWNIX1NoLVZWOUFhckw1RTB6Y0o?oc=5\" target=\"_blank\">링크</a>)</li>\n        <li>[2026-12-15] Another US Offshore Wind Farm Reaches First Power (<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxORTdMYmh2OGg4ZmswRFZ6UHNiWVJQeGNoTHZrb2ltNWVYaEd6QjJVTHVQdDZPenNJZjlyUVF2OVVSWm8wSkZKWWs5bjlrTE1sb1F0azFRUFExSmRxUm1vQ3NKTXdxN0wyM3NkMl9qTE5jekpBQXRCUGZTYlZHZkU1R2RqMkRyYWZUVzg2cjNDUm9Sdw?oc=5\" target=\"_blank\">링크</a>)</li>\n        <li>[2026-12-15] Eight states sue Trump administration over deal to cancel offshore wind lease (<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxNcWZyR0t1LU9QVTB0c1VnMjRnUXhqR29yLWZBMklkQ3R5X3FYNWJoYlJSakM5MFdzd3JBOFNqVmZXN2taR1NGd19KOHNRaDZ4LW42Snd3allnUjVDcnA3ZTFuRVdtdlpRUGdqdjRIdkNpSk9rZnpITVh0aV9WSlNCMnY2X1ZDMXFGVFlUNTM4WWpYbnlVN3E5Qk5kRWUxNHAxZGdkbmxmOHN6QWFBMEgwcEc3WE5zWFpHQWJSVW13ZXFtUndZNjFv?oc=5\" target=\"_blank\">링크</a>)</li>\n        <li>[2026-12-15] Apple Signs Deal With German Offshore Wind Power Firm Windkraft (<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxQSUloSFpZN040cEdsVFktRllMSFl0b0NLOHhfZkxIX21KdGxxbmtzNEJVMlo5ZWEyREd4QnRpanM2U01RLXU3MXBaNFJ2V0xNeVNMQzR1UzVGdnFFNTJYUW5qeHEteTlpanNLYVctaFJxU0E2Z1BnaXVvMUNQZkNIb3I4SmpTQ2hTOGFPRWo5bUo?oc=5\" target=\"_blank\">링크</a>)</li>\n        <li>[2026-12-14] Apple Buys 100 MW From EnBW's He Dreiht in First Offshore Wind Deal, Adds Brandenburg Solar Contract (<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE4xWnhzMkxJbWJEOU1CY0hhejl3aGNBMl9NTGM5eFJRN0FRc29fbTBkb3JCR3FpN2gwRVRMMkhYVEYzNHRyQmwtejNsU081Ql9PZTNoeFNvM25jRE9keUJNelFTNEJqdw?oc=5\" target=\"_blank\">링크</a>)</li>\n        <li>[2026-12-14] Swedish engineers complete the basic design of a two-bladed floating wind turbine for a proposed 20-MW Australian offshore project (<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE1mSk92NEdVTWxJVGFkRHdHMld2OUVrcE5BVEFNREVDR0stbFI1NkMwcUlxWXM2bHMwSGwtMWd1TUJNb2hrRmNpNDIwRmFFUXNEME1taDlGNlJabE5NTVNGR0xmVXJ6a0YwbGZnTHp3MmE?oc=5\" target=\"_blank\">링크</a>)</li>\n        <li>[2026-12-14] Orsted tipped for success in Taiwan offshore wind auction (<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdmpxZENJV2tqQjBXS3Bacy1UbHFTTWVDcGRLd0NmR25PZk9FNzFmcWdheUM0UF9lbG92Q3NIWGNQQmhTaWl4SWh5eS1ad00wSEpUMHBOODJCWmkyODY0YnVhZ200YlNITWFxd0FhMnFhWXRUbDZsQlZFZEZoOHBlaDdTNldTTHNHb3pETnMyWFc5MFBxTi0yVlNWVDl4OXZLbEE4eHlMZFRQQ1E?oc=5\" target=\"_blank\">링크</a>)</li>\n        <li>[2026-12-14] China: 600-kW offshore solar plant aims to withstand level-15 typhoons (<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxQZW13YzVUaXRzQ1daWkJ0X1J6MmZydVo0Q3V1SkZ1X2paaTU2Vy1DYWd3UDF0VzdmYVpLdndLNnVOTk5zdVdnalVkakxlOGlIMXkyRFlyT1hUOUlpbEJYd3JlZlZ0c2lUMml5ekhxaVZuVkFIcEQ2Nm44cUhwLXoyaFVOZXRXTDRIWTVScUdwanM?oc=5\" target=\"_blank\">링크</a>)</li>\n        <li>[2026-12-14] Netherlands Receives Multiple Applications for Two 1 GW IJmuiden Ver Gamma Offshore Wind Sites (<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxQQnJYcjF5aUZ0RWEydjB3V2xCZC1IengyTUR5ZThPb1IwM2hyTUFzM2lscmpBaGNoc0t5MlBlZ1k5Ym02bDRNcDZWUkgwX3BRV3JBbW1VYVNldWdwM3BvNm1ZVEl6SDBlZkMxcGpsOVRmdWh5R1V1ejFtRXpiX2RlTktNRDZpdlUtS3MxUnk3YWR4dGdwNEh2R3NvekczeEV3VmVKaGducUxBdlpZTVBJLTA0Tm9iUWVPZlpJZTUzU2RfdWhqWWJTcml6RWFHTms?oc=5\" target=\"_blank\">링크</a>)</li>\n        <li>[2026-12-14] Offshore wind saved Southern New England ratepayers money, report says (<a href=\"https://news.google.com/rss/articles/CBMihAJBVV95cUxQd1ZWazd2SXJXM01fWWdyV1JHQm5yanZBbVBYUThaZlJEbFhVVlVSY0pPTUNyYXhrTFhqMC1nTjlkUmgxU2ZpRnVDQ192T3NSQmIyOVUzdVJhbnJ3QnJndE5keFRWQnJ2MGxsZnozSWdyNm9YWGg2SUp4Mk10bFQzbTIyMVFSZVhOWW5QQzFHbTRsMGxmM1BPZW44dHlJdWpIaTZkTG9DelBENVpxdk5KaDNvRHBvSFo2eWlqcWE2VjBmQzVWeW1zeXJoaDUwM2FCeHl0aVRMYVRVSVNMaGtuMWpvNlg2N1gzaExxa05WNmNtZm1JU3pZOV9ySkxrX0ZEWXJONg?oc=5\" target=\"_blank\">링크</a>)</li>\n        <li>[2026-12-14] SSE Lines Up Cadeler Installation Vessel for Scottish Offshore Wind Project (<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxPbGg4QWpKTHV6c2gzb2ppc2dPTm9oTE9Fd0NrbUdIay03a3lKWm1OQjZNWkdzQndOSUdqclh5Mk9TRUk4cTVLSk1DTjVUSGtJXy02U0ZySHJBUGN1Q3pSNmRSN04zenoyRUNlTG5VbENDd3hnZktPY3lXMHA3djRLYXo5MFMtQ3RtQ2RQSmJHS01Qc3hlclp1ZlFiZ04wdk5yOUdkb05KY3UxM2pWSUNleXV6TQ?oc=5\" target=\"_blank\">링크</a>)</li>\n        <li>[2026-12-14] Ørsted’s generates first power at 924 MW offshore wind project in New York (US) (<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxOaXFySnd6UW5HcFZUWUtvb21qVnhlUUxBTG5PUXh6c2ZUUzlVTllhUnE4LUlmTE1tbmU5azFVSl9KMGZDbzFZT25KTVdIY2NqZDhqbW0wcDBqU0pTYy16WS1ET3puc19WR3MzZjlsUENkUTVoR19ERU5YTTNHQkV4Nm9uS2FwUEtyZUl1N3JPRWFXbFRTTGVzWkdKMXpuUWVfeVJQMlAzTG1Ud3VpMFhEYlRKQ2V1anNZS3J0RHJkeHZ5MGlxSi1wS3paRQ?oc=5\" target=\"_blank\">링크</a>)</li>\n    </ul>\n\n    <h2><b>3. 산업 시사점</b></h2>\n    <ul>\n        <li>\n            <b>민간 수요(PPA) 중심의 성장 모멘텀 강화:</b> 애플 등 글로벌 빅테크 기업들이 대규모 해상풍력 전력 구매 계약(PPA)을 본격화하면서, 정부 주도의 보조금 의존도를 낮추고 민간 주도의 신재생에너지 수요가 산업 성장을 이끄는 핵심 동력으로 자리 잡고 있습니다.\n        </li>\n        <li>\n            <b>국내 시장의 변동성과 선별적 투자 필요성:</b> 국내 해상풍력 시장은 대형 프로젝트의 입찰 이탈 및 어업권 상충 등 구조적 허들이 존재하지만, SK이노베이션 E&S와 같은 주요 플레이어들의 자금 조달 가시화는 우량 프로젝트를 중심으로 한 선별적 성장이 진행될 것임을 시사합니다.\n        </li>\n        <li>\n            <b>규제 및 사회적 수용성(Social Acceptance) 리스크 관리:</b> 국내외를 막론하고 어업권 침해, 환경 파괴 우려, 정책 및 법적 분쟁(미국 행정부 리스 취소 소송 등)이 해상풍력 사업의 주요 리스크 요인으로 작용하고 있습니다. 따라서 향후 성공적인 프로젝트 완수를 위해서는 철저한 사전 환경 영향 평가와 지역 사회 및 이해관계자 간의 이익 공유 메커니즘 구축이 필수적입니다.\n        </li>\n    </ul>\n</div>",
+  "lastUpdated": "2026-12-15",
   "keywords": [
     {
       "sheetName": "국내",
