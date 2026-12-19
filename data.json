@@ -1,13 +1,67 @@
 {
   "kpi": {
-    "total": 7582,
-    "domestic": 4387,
-    "global": 3195,
-    "todayNew": 9,
+    "total": 7599,
+    "domestic": 4396,
+    "global": 3203,
+    "todayNew": 0,
     "todayDomestic": 0,
-    "todayGlobal": 9
+    "todayGlobal": 0
   },
   "domesticNews": [
+    {
+      "title": "부유식 해상풍력 추진단 출범…22개 기관·기업 참여 - KBS 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBoTGhWbm1OVzF5aTdZYWtnRk90VXpUZldPYVB0cl8wa3RobW8zY2RIY2tITlNWSVhmckZTMFhtRXh2UENPdFBiaHlmZDU0YkVrV3hDSFBmN3pwaUE?oc=5",
+      "date": "2026-12-16",
+      "status": "신규"
+    },
+    {
+      "title": "진도 해상풍력, 마지막 관문 넘을까…이재각 군수 해군작전사령부 방문 - https://www.ppss.kr/",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE94bGdBNGlDcmdkM0VkVlF2cWpPLWdid3cwa09WV1pQUlVZNWRLdERtMlFoYmR5TlFEU1NUZ0NxQ0JTX1BCb0hCOFFOa2dRU05wSk9RcWlBMUlQQm15dGg5LU5sME0?oc=5",
+      "date": "2026-12-19",
+      "status": "신규"
+    },
+    {
+      "title": "6천억 규모 RE100 펀드 조성...태양광·풍력 ‘집중 투자’ - 에너지신문",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE44UEJldGY5MGE4TlJoV0ZtdlFPMkpqNVdlSGVva2FjdktvRnZLZ3k0Z1p5UUJrcjdXWWd5cG1SZDB0cFJxOGtHYkR3cVRLWUZjU0tpR0pyZWc5cnY0ZG1PUmI3TXN1d3otenM4c1hWeEFoZw?oc=5",
+      "date": "2026-12-17",
+      "status": "신규"
+    },
+    {
+      "title": "경북도, 풍력·분산에너지·수소 신산업 육성 본격화 - 에너지프로슈머",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBUTEE2WXpyRUVTTy1EQUpxbnc5SEtLSTU3amZjb0theVc3ZjVYZi1VYVhIQU8yNndiRlVmdkR0aFVVbHFsbFZXZlctRDI?oc=5",
+      "date": "2026-12-17",
+      "status": "신규"
+    },
+    {
+      "title": "진도군, 해상풍력 집적화단지 ‘군 작전성’ 해결 총력…해군작전사령부 방문 - 서울뉴스통신",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9HUnRmM3JwcHhrWHZxOUdZUlVQZklOb0hlZTB0V05XSEFfNHp3Sk0xems2bTg2VnZELVlkTTNMSjMzYkN2NVpmc1cxSDNTMHE4ODEtTXJnTEdZLU9xRjlLR21Kck9ZQURkekpF?oc=5",
+      "date": "2026-12-19",
+      "status": "신규"
+    },
+    {
+      "title": "통영 해상풍력 ‘갈등 완화’…“접점 찾는다” - KBS 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE92elFyVncyNHlUckdHcFpNd3BVSTBvYnFXb0Y4Snc5dERjXy02bEVUWTZBVEY2aXQzWWI5Zjlvcm1uQXVlYW9nN2FFUWtpcWw3MVFpcC1ZQ3MyQ0FVUTQtRXB6WFV6Zw?oc=5",
+      "date": "2026-12-16",
+      "status": "신규"
+    },
+    {
+      "title": "바람이 주민 소득으로…강원개발공사, 고성 육상풍력 개발 추진 - 연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1QZ1gzQ2dMUzRsLUhzaWVuRnByU1llbUVLZzhRbVBGbEp6TGItWE9kYm9fd0E5ZHZ2Q2xEY0pPVU5LSDctQ3g2VnBBZGYta2YxNzRKYWU3VFlfb2xnVGwwZ9IBYEFVX3lxTE1QZ1gzQ2dMUzRsLUhzaWVuRnByU1llbUVLZzhRbVBGbEp6TGItWE9kYm9fd0E5ZHZ2Q2xEY0pPVU5LSDctQ3g2VnBBZGYta2YxNzRKYWU3VFlfb2xnVGwwZw?oc=5",
+      "date": "2026-12-15",
+      "status": "신규"
+    },
+    {
+      "title": "진도군, 해상풍력 집적화단지 지정 조건 해소 위해 해군과 협의 - 매일일보",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1MRUFEeXIyNjQ3eXZvSzE5ZHBEQXppS0N0YUlvVXQ3Wm9lZi1reWlReVB0NU1BcDB5dnlpSUVfUDYzN3hLQWIybWh4b0ZlYy1RRmJiYjRtN1FYMFVxQ3RmbnFzeVA?oc=5",
+      "date": "2026-12-19",
+      "status": "신규"
+    },
+    {
+      "title": "인천 송도에 12개국 해상풍력 전문가 집결...국제 기술 협력 논의 - M이코노미뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5BbXJzdENfQ2RCRmt4N1dTVFdTSVNUd0F0VDJBZDRRRm1DVVYtcHB1X2NwTW1FQktJalMxZWs1ekJaNDdLXzBlOGgwVHdRQ1dzdjN1MXM1UDRfQkZNWUxJbmQwb3NYM1k?oc=5",
+      "date": "2026-12-19",
+      "status": "신규"
+    },
     {
       "title": "전북 부안 해역에 7조3천억 규모 해상풍력단지 조성 본격화 - 해사신문",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ldmpFZFh1U25rUXFvcksxZExCNS1XVG1QZW1tdVJmV2s5OWpwV2Q4NzU2dFlRczgyQmVBVk81UnpTeGJNdnlKUUd6UXZxcGRRWklFa0NXNDhCemIxZWVBdlpEUm1MRFotTWpJ?oc=5",
@@ -1753,63 +1807,57 @@
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5KeERnWXpIaVVBa0ZmRURUQW1UcUZyREtYeHZ4UUREWHJCR3lwRHRKbDJtSmtMYzNDMFVCR2xlTC1UNzlockVWa3dFMkRIWWt6aWdBRWQ2dUtGaGpLaWU1TdIBeEFVX3lxTE91RVc1eXdpRnBhb3l2UjNqQ1ljM3d6eHVQYThRQU5FYUtHQ1lESUtORmo3WTdvajVUNkNTS25UV1A2ajJTcXBCakRSX2dnaWczQThJMDR4RlJ0OU9EQXFMWUpRWm92UjFLYkkwLTlUS051WTFmTjhMTQ?oc=5",
       "date": "2026-11-30",
       "status": "신규"
-    },
-    {
-      "title": "인천시, 2027 대한민국 해상풍력 대전 개최…글로벌 해상 풍력 산업 교류 거점 도약 - 연합뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9IUGF5dXRGTW1CTU81MGUxRjlBOUNHY0tldEZOM0xPOUpOQjQwZWZmdTRJbWtYZE56QTN1YTJuVDgwbV9jVUVHUTQ4Wl9XY2ZZaFRsaVQwNmtxOTA?oc=5",
-      "date": "2026-11-30",
-      "status": "신규"
-    },
-    {
-      "title": "‘찾아가는 해상풍력’ 주민소통 강화…“이해 높이고 상생 모색” - 전남타임스",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1xd0RuTmYwcUs5d1FWNkRWTjdHWjJfUmhLTU5odDZNd1hfN1hvb1hKM3pHUjFyYmZPcVNfWjVIdHhxbGpUVG4zYzV2Z0hZR1g3bVVJbUZVZlM0Snh5QmJ6SXRfeUdJUQ?oc=5",
-      "date": "2026-11-29",
-      "status": "신규"
-    },
-    {
-      "title": "프랑스 500MW 해상풍력 완성…6개월 만에 터빈 62기 설치 - 에너지안전신문",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB2X08xUUlBZ0c4R0lrNWc1SndjR000OVZQcmotQVY1QVRUSXdsN0U3S0xfdHJEZ0l4VDFpN3FtUzJNZXB3djFURVRfaDhjSzRJTjVnYWJ1bk1BWndEUkZfQXJ1blo?oc=5",
-      "date": "2026-11-29",
-      "status": "신규"
-    },
-    {
-      "title": "국정 접점 넓히는 김상욱 울산시장…부유식 풍력·AI 센터로 신성장 축 겨냥 - 베타뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5KT2U1ZEdtNUlWMTRnQkpQY0ZXNkY4OVJydFhUaDNhUzF6ZGdqOWg0bERmU3l0VWFyUXloVDh5TVU4R0hsYWdrcHFEdV9JQ0VzME1MMUpzVHhvZnVLWjJxLVBxNVQ?oc=5",
-      "date": "2026-11-29",
-      "status": "신규"
-    },
-    {
-      "title": "‘추자해상풍력’ 엇박자 우려에 제주도 “정부, 반대 입장 아니” - 삼다일보",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9OUnJZYTlWYXBKbnQ5aVAzV25pdHM4b2d0VUZEbUJ0b1FLSUJMQ0xsanFPb2pHNmpRWHVCbTBwSzRFTEdnbndHbl9maWlKRy1kREpfSHhDQ0pSdDd3UTBmVTVpbkdiRW14OHkyVA?oc=5",
-      "date": "2026-11-29",
-      "status": "신규"
-    },
-    {
-      "title": "재활용 난제 ‘폐풍력 블레이드’, 2,000℃ 초고온 가열로 ‘그래핀’ 재탄생 - ESG비즈니스리뷰",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ucmdPMm9ISUZuVndnRDNuRVBkbDZ4aWpndjhISXJtS29SaGRqWUd0SHBpM0pXd1FwY3lrMzJqc3VFbWN4SUJyVkRhSHNUZDhEUGFNZE54bFZUN1dXWWNlOFk3YW14cEk0MUxHVnk5S3oxMGM?oc=5",
-      "date": "2026-11-29",
-      "status": "신규"
-    },
-    {
-      "title": "풍력발전시설 종사자 안전교육으로 사고 예방 강화 - 지금제주",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE41UzZJWThTR3NvN3RrVEV5Si1URFdmdEN1cnVOUlpIaEx4RUhnVkdwZm0xVl9JaV9uM1Y3Nkg3aV8xRjFXVDhFUWg4a005NnBjNFFwY0UyMlpKREdQS1UxQlRFUDg3RlpENUVMdTVR?oc=5",
-      "date": "2026-11-29",
-      "status": "신규"
-    },
-    {
-      "title": "신안군 지도 해상풍력 배후부지 조성사업'에 현대스틸산업 1100억원 투자 - 매일일보",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9iUkUzS1AtMV83d2dzUWtpR3AtWG9vcHFnZFZLaFdzUXVKdzltUlBxdm93V2JsTjNEUmZ0S0FUcVFWOUlDa3hBenEzdG1TSTNtaVVCTG83Z1N6VFFLU3pVcFc2eVk?oc=5",
-      "date": "2026-11-27",
-      "status": "신규"
-    },
-    {
-      "title": "제주도, 풍력발전시설 유지보수 종사자 안전교육 실시 - 뉴스제주",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1JcXBJaUtzRW9sczlBNGlnMGsyLXR0bHlrTE9veHBaRTktcXlZTl9FOE9MdHBiSFRFSUtHOV9TUy1OY2JHaEtqcmJDWTJzMXJBNERMdWxFdFNWYzFESTUzZHNwbHJ6SGFCM2dj?oc=5",
-      "date": "2026-11-29",
-      "status": "신규"
     }
   ],
   "globalNews": [
+    {
+      "title": "Two offshore wind farms cut New England wholesale power prices by 7%, analysis finds - The Cool Down",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPLUFrcU1ELWdIQ2tyNkxXczhfUkNJcmNWTnNocHJYMzJBeTVGUnRLTFZsTFFPNE85YVZwdzh2R0MxcTgtTW9UcEFsX0h4dExyM1g5NVFvVFNMeFdTNTFYVzhWdFZWblc5ZFhvVl9xZUYxbkpBTzR2MldXUjdrRGVaeG1qUkRrRGs4Xy1aOFA1TnlvYlJJMG1zb1RB?oc=5",
+      "date": "2026-12-19",
+      "status": "신규"
+    },
+    {
+      "title": "Floating data center will operate off Norway to show how offshore wind could power AI - TelegraphHerald.com",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRDZld1JMMi1HeTBaYTJDZ25HcTVSQzdVcGpTMUd4Mmo2d3BwT1lhQ2h4WkM5VDhwNkYxcnNXck0zRU5nMk5fODdOWUVudXRXYU5UblU4YUZxZmZOMGhZV3cyZ0dpbWdnNkhxR0xzTGFjTjZITWFfSUxLV3ZvUF9mSmoyUVFvTFl2eWFZLTk1OWNVbzRGbGE2Tw?oc=5",
+      "date": "2026-12-19",
+      "status": "신규"
+    },
+    {
+      "title": "Federal government defends Virginia offshore wind farm in court — despite Trump’s attempts to halt it - WHRO",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxONjl6MkFQRXJXa01GMi1MWklsMHdtZVZLRHM1em1PS0hIbW5xSUJJY2Vudl90WllJaVgwUnAzYVdkNnhPcjlydUIxQTJXYzVSVUxTeWJQOElCdHBkSFFsWUxZTTJJa1Z4MzRqN1hzTTZKWkhZMFgtdC05NDBuaDl3RFFUMDAxMDRVN3lDRzc0N2h4S1AtcGU5TlFQX2ttMFQ5SzZxRW8wTk4yWkE4ZHVOQjVwV2FTTWJQTU5LRnNDWVYxc0ZwT0lOa3R5a1R4QU91VjFTVENLcldwZw?oc=5",
+      "date": "2026-12-17",
+      "status": "신규"
+    },
+    {
+      "title": "New York, other states sue Trump administration over $1.22B offshore wind buyback - ESG Dive",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZDEzTzdfZ0hQTlZ0bWR6Y1c0N1ktRHVKLWp3QVdOc2dGamJaZ1RYalpIcjAxTVBKODd1aGEyVDNqUUxDSGFMTERsUVFsN2hNQk9zUW11dF9uSndCX0E4WVJzbnJUSFFGYjhYb0dkTWE0eTFzM2FUaWRnSWcwQ25OOXJlQlpud3BIdXRLcktmVkhrNVNXSVYwazdJU0VUN1BGWThF?oc=5",
+      "date": "2026-12-19",
+      "status": "신규"
+    },
+    {
+      "title": "Yes to Wind: Sierra Club, Elected Officials, & Partners Celebrate 10 Years of American Offshore Wind Power - CleanTechnica",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNM2VCNzc0dzhvTUFmWm92enRhNjR2MHpQczRNSVRoNlhka2ZwTVJXWHY3cnlkemZWc041d3kyNzB5RUxkWjBkcFZLNDl3YXNRc3l2a1dxcVdUSmV1R1hFQXdFS25rWEJmaVRMaDZaNm1vc3NkQ3pHbW01Y2paeHJEUG1QYnZHWE1JTEpDWmVIUFdscy0xeC1zTTFtWm9xelEwcWx2TmZKeVhfY05kZ0hxLWNjQ21CRlhkaUo1X2pqM1VFQjhrci1WdEdLa0pXZzgycW5udjlB?oc=5",
+      "date": "2026-12-19",
+      "status": "신규"
+    },
+    {
+      "title": "The 10 biggest US clean energy stories of 2026 - Canary Media",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdmE2dWZBdXY4U3ZLdXZ0WjdVSVptR1lpaWpxRXVtb1YxYUxyWXhZckZaRjJXVWNpOG5ZRGFHZDBvVG9nbWVVRVptVWtHVmljbU96SjV4LUlHM25meVE4OWNmZUpCUnU3TU9XNjdZMl9LTzM4Rmg3QjktY2QyNy0wbXMzcW1vQTlLM0FydWNxNA?oc=5",
+      "date": "2026-12-19",
+      "status": "신규"
+    },
+    {
+      "title": "Skyborn Set to Join 1 GW Polish Offshore Wind Project as Ørsted Sells Its Stake - Offshore Wind",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVVpGQkVsMlJmeHBQR3pjSXhuNUpXLVRpbkVBV3oxNjRkVWNaT1E4YXJueXp3Vm9za2M5VEVwN2VVbjhXTDZUZG91UDUyVlNtMXhlbDVYQnZ4VjdzOE5pdnI5TFRYU2ZZeGdMYWYzQTdkalhXa3FYM1dDX0EtY2FRN0pzSXJQbEI3MnlZU3NKWnI4bGVTcm5ueU1FV2xrcmk0cGNOMF9GTFFoYW9aUDdxNEx1c05fME9zZW93?oc=5",
+      "date": "2026-12-19",
+      "status": "신규"
+    },
+    {
+      "title": "Orsted divests its 50% stake in Baltica offshore wind farm to Poland's PGE - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZk9tZnVUYmdtR1VIUzBjOWNoT3hGNUY4U0VKODZ2dWtpZUtTNDdXS2d1RUFyR0ItbW5oV2kzbHVLSHBkZVFXNkJJNXR0ZVVNVWNhejZEUGJlRzNxWkJ6aUlwa1FZaG9fa0dBTDJ0OWRTUTkyd3VORjlRRHEwOXhpSkpETGNqNi0tMjVOalI3cW1mVnBjcElIU0k5Zml4RHJKYmtDbXJiZnpiUWU2dWlyQkNYRThSWjdXVmc?oc=5",
+      "date": "2026-12-18",
+      "status": "신규"
+    },
     {
       "title": "Northeast states ask courts to block offshore wind lease cancellations - National Fisherman",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNd0dHUWhyNk96UGlaakNGUE1uY2l6bElDNmU0dTlCWEI3d200ZHdJUTEzRzFJbWxhcloyRVRMcWYxai1IeUJnemFzNVFTNnBXOFBWNklfZHpQUkR4anR2VHY5SlZBYjRaUlNLc2ZVazFOYU9adEVSVGRuWFd0QUZfVVZ5TVZBaS1JTmh6cFZidHgySGl1d20tMEQtRmNRRlNqMUM3a0UzWQ?oc=5",
@@ -3561,54 +3609,6 @@
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVVZSZjRXQVd6SWRORDU2OWVxMHJya0tERE10cTYwdVh2RGQ3NHJaSDExem1VcDhDUEQ0YXFlYnJsZE9NcVJYZFZ0SEQzSDd6dkpwMExUZ2hITFdoQXdlcUZlcUdJa1dPd3I3ano5b0N1ZzBvNFUtc2FIbzFaa25SeXRJRXVrWWRJbVc0S2FMTV9uS3M4MnNvVUl2RUZlYVVTbWc?oc=5",
       "date": "2026-11-20",
       "status": "신규"
-    },
-    {
-      "title": "Offshore wind projects advance as investment, construction and grid expansion gather pace - Offshore Magazine",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQSFl0emRUQURwWHpHRE15TXFvaEUydEN3QnFIbENmX05acHdxZ1piNVNlRC1BM25PaGpLVk1rQmFFSko2bkRkd0ZHLWhRZVl3RkhoYVhQQ2tuaVRkTU1WcEtJaUZCUEtwVVhtSC1YNVVZTE50ODZCVUcwMktPYXlfRHpfdk1POGszNHhJVUpWd3JFRkUtV25tQ0k1dFRIcnNyOFhSQlA1c3ZDZlRVVzNpc1Qtd0hsZ01FOExWYW1oVkg5WG85M2xueWxvczE0NjdVYnNqLTlYYkF6YU5oSTJvRjNR?oc=5",
-      "date": "2026-11-20",
-      "status": "신규"
-    },
-    {
-      "title": "New York awards ports $230M in repurposed offshore wind grants - Canary Media",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQenhvOEpGWWE4R2VLdkx0bmxzMWdGc3NtZG9zN3Y1MkZjbFpRTTFmd3Z1WHZ5QkwtaVQ5clZJSmt6Q1pWME8zTFFseE9HaVNSVEdnbS1qNm5lRzFnU2pjdHR2Z242OE1oS2twR3VJT3FzOXpnMG1wVjVvVFFCOUVHNUtyckd2ZE9fQ3VKYU1WUzhxcUVhWEZnbmlqY2xXMldHNl9ZMk5LMlhXd05NODZqZk8wdHBzUQ?oc=5",
-      "date": "2026-11-21",
-      "status": "신규"
-    },
-    {
-      "title": "New podcast: Windpower Monthly visits Rampion offshore wind farm – part 1 - Wind Power Monthly",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPQlh2NjRzUWtKakRZZ1JjT2hTM004S3VlSzhWSkZjUVlDNENhQjRQelhCWDJpNjFTOXZ2U2hxR3VZTjlMaDBNNGtWTElNaDN5TlJyenJ1WFZLQ05mZ0tnLUExYW5yNUdfUU8wQnhnSm9nSDNsNlVibHpRWldGOXFRS1BKbzBJS0JjWFhGOWtpZWR4T0ZfLUVROGFNZmJWSUpNMXMtRlVMc2tBV01fZHJrdk5tbVFUOWRGQkxfVnVMMFNXSG1WYS1nSQ?oc=5",
-      "date": "2026-11-20",
-      "status": "신규"
-    },
-    {
-      "title": "These US fishers see offshore wind as a ‘godsend’. Trump wants to shut it down - The Guardian",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSHpNZDRsTy0zTjJZQ0hCR2pTaHBQRlFqcmhjVllJTWRlLWRiUzhfZnpZNXFxR3R1bmpMLTNJU3RpQWNxMnJMTlR1T1hUaXNGcUJneUpPamFQOVRUeHRMN0xSakRwbi1HYURUNkRGVkVmcXVMOXJVNlU5WXd1cE55NHlZQmU3aUQ2a0dnTmpB?oc=5",
-      "date": "2026-11-21",
-      "status": "신규"
-    },
-    {
-      "title": "Low clouds can boost offshore wind farm output, Netherlands researchers find - Yahoo",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQX2d3MzMyRzBSTTVPeF9BZUN6bldBSno3dDU0SExLQmtrU3hfOEVnbUUzS29nay1TbkdYWkVkeGRja0ppZ00yaDlPb3JJNlpNZDgwUEQ0a19tZmV4NWhXSS1ZM0c4ZWdZRzNYRHdqdFliUFY5eUNuYjFjcDhIRHJhb1RiRE5tNFZxZE9Nd29HUTV3U2c?oc=5",
-      "date": "2026-11-21",
-      "status": "신규"
-    },
-    {
-      "title": "Ørsted wins The Earthshot Prize 2026 - Energy Global",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbHlIakVYX2kteThYWWdLTlpodUtSZjFJUlN5cnFWZVVVbWstdmMyQnc3VGdFdDUtcVhRZVI1SDFtMnJBYXM0NUQzSU5BQVc5VkdKRHl3eFIwdmp4eDQtTmZWVEF1MG9NMnJGZWdYeDZxWFlSM05Pb3lHeDlfRTctTUtyZmhRUQ?oc=5",
-      "date": "2026-11-19",
-      "status": "신규"
-    },
-    {
-      "title": "Nordex breaks Vestas record for most powerful wind turbines in North America - Recharge News",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPME9pWVV3Nl9BOVl6OEQtLW93VHQwUDd3OEdHbGRQZk41ZW4td1UteDdveXpXSHEteXZXamdOM2pVNk1CMUh0NlFUNDk1ZjA2UFFWTnBwX2MyNHFzeUJEMjQtbXJvOUxqRU90ZkpjSGt4U0ZBajRiRE1RU3NqQ2tZdmlKdjNCd0hkQ080T1FJNmtDcG5LQk14dFJHWjNoYnUwYVNDaEtyZFpXZ09PUC1pLW9LOVdGLVpQUElqSXROcEYwcEpfSGo4dnlB?oc=5",
-      "date": "2026-11-20",
-      "status": "신규"
-    },
-    {
-      "title": "New England offshore wind workers face a thin pipeline despite court wins - NationofChange",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRGR1SnpFMmtNaEFHVzJiMUY5TnRHQmVvdGpFNm9LYXFBZFhFYkN0dUhtQTFFYXpnUDgzM3Y1M2Nnb3lpSUJ0WnhaNGRDb05ZSWU5bF9zNG9XVDFkY3hOT0RPTU03aG5RYm1GeDRJOXZQVUczakx2Q1RTNE81YVRuSmN3bVJKRFNKRHViTmIzWHhac0lBeUIxREM1N0xScXlGYXh3cE1qSGp6THBxa29EcjdjUVRhUmc?oc=5",
-      "date": "2026-11-19",
-      "status": "신규"
     }
   ],
   "trend": [
@@ -5181,10 +5181,15 @@
       "date": "2026-12-19",
       "domestic": 19,
       "global": 15
+    },
+    {
+      "date": "2026-12-20",
+      "domestic": 9,
+      "global": 8
     }
   ],
-  "latestReport": "보고서 생성 중 오류 발생",
-  "lastUpdated": "2026-12-19",
+  "latestReport": "\n<!DOCTYPE html>\n<html lang=\"ko\">\n<head>\n    <meta charset=\"UTF-8\">\n    <title>신재생 에너지 산업 분석 보고서</title>\n</head>\n<body>\n\n    <h1>신재생 에너지 산업 동향 분석 보고서</h1>\n\n    <h2>주요 이슈 요약</h2>\n    \n    <b>1. 국내 해상풍력 인프라 및 규제 해소 노력</b>\n    <ul>\n        <li>인천 송도에 해상풍력 전문가들이 집결하여 국제 기술 협력을 논의하며 글로벌 네트워크를 강화하고 있습니다.</li>\n        <li>진도군은 해상풍력 집적화단지 지정의 마지막 관문인 군 작전성 문제를 해결하기 위해 해군작전사령부를 방문하여 긴밀한 협의를 진행 중입니다.</li>\n        <br>\n        <li>관련 기사:\n            <ul>\n                <li>인천 송도에 12개국 해상풍력 전문가 집결...국제 기술 협력 논의</li>\n                <li>진도군, 해상풍력 집적화단지 지정 조건 해소 위해 해군과 협의</li>\n                <li>진도군, 해상풍력 집적화단지 ‘군 작전성’ 해결 총력…해군작전사령부 방문</li>\n                <li>진도 해상풍력, 마지막 관문 넘을까…이재각 군수 해군작전사령부 방문</li>\n            </ul>\n        </li>\n    </ul>\n\n    <b>2. 해외 대규모 해상풍력 프로젝트 가동 및 저탄소 공정 도입</b>\n    <ul>\n        <li>덴마크 최대 규모의 해상풍력 단지에서 터빈 타워 공사가 마무리 단계에 접어들었으며, 저탄소 용광로 공정을 통해 생산된 철강이 활용되었습니다.</li>\n        <li>오스테드(Ørsted)는 북해의 혼시(Hornsea) 세 번째 해상풍력 단지 가동을 시작했고, 다른 대형 프로젝트들도 터빈 설치를 완료하며 본격적인 전력 생산에 돌입했습니다.</li>\n        <br>\n        <li>관련 기사:\n            <ul>\n                <li>Off Jutland's coast 72 turbine towers stand finished at Denmark's largest offshore wind farm...</li>\n                <li>1.4 GW offshore wind farm starts producing power with 85 of 95 turbines installed</li>\n                <li>Ørsted starts up third North Sea Hornsea wind farm</li>\n                <li>Skyborn Set to Join 1 GW Polish Offshore Wind Project as Ørsted Sells Its Stake</li>\n            </ul>\n        </li>\n    </ul>\n\n    <b>3. 정책적 갈등 및 미국 해상풍력 시장의 법적 공방</b>\n    <ul>\n        <li>미국 뉴욕주를 비롯한 여러 주정부는 트럼프 행정부의 12억 2천만 달러 규모 해상풍력 바이백(환매) 및 리스 취소 조치에 반발하여 소송을 제기하며 법적 공방에 돌입했습니다.</li>\n        <br>\n        <li>관련 기사:\n            <ul>\n                <li>New York, other states sue Trump administration over $1.22B offshore wind buyback</li>\n                <li>Northeast states ask courts to block offshore wind lease cancellations</li>\n                <li>The 10 biggest US clean energy stories of 2026</li>\n                <li>Yes to Wind: Sierra Club, Elected Officials, & Partners Celebrate 10 Years of American Offshore Wind Power</li>\n            </ul>\n        </li>\n    </ul>\n\n    <b>4. 해상풍력과 신기술(AI 데이터센터) 융합 및 금융 지원 확대</b>\n    <ul>\n        <li>노르웨이 해상에서는 해상풍력이 인공지능(AI) 구동에 필요한 전력을 공급하는 방안을 실증하기 위한 플로팅 데이터센터 운영이 추진되고 있습니다.</li>\n        <li>일본은 정부 차원의 재정 지원을 바탕으로 해상풍력 발전 보급에 박차를 가하고 있으며, 콜롬비아와 스코틀랜드 등에서도 부유식 해상풍력 및 지역 사회 협력 프로젝트가 활발히 진행되고 있습니다.</li>\n        <br>\n        <li>관련 기사:\n            <ul>\n                <li>Floating data center will operate off Norway to show how offshore wind could power AI</li>\n                <li>Japan To Boost Offshore Wind Power With Financial Support, Nikkei Reports</li>\n                <li>Colombia’s offshore wind ambitions meet communities wary of broken promises</li>\n                <li>TODA Corp. joins Pentland Floating Offshore Wind Farm new partner</li>\n                <li>Two offshore wind farms cut New England wholesale power prices by 7%, analysis finds</li>\n            </ul>\n        </li>\n    </ul>\n\n    <h2>기사 목록</h2>\n\n    <b>[국내 이슈]</b>\n    <ul>\n        <li>[2026-12-19] 인천 송도에 12개국 해상풍력 전문가 집결...국제 기술 협력 논의 (<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5BbXJzdENfQ2RCRmt4N1dTVFdTSVNUd0F0VDJBZDRRRm1DVVYtcHB1X2NwTW1FQktJalMxZWs1ekJaNDdLXzBlOGgwVHdRQ1dzdjN1MXM1UDRfQkZNWUxJbmQwb3NYM1k?oc=5\" target=\"_blank\">링크</a>)</li>\n        <li>[2026-12-19] 진도군, 해상풍력 집적화단지 지정 조건 해소 위해 해군과 협의 (<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE1MRUFEeXIyNjQ3eXZvSzE5ZHBEQXppS0N0YUlvVXQ3Wm9lZi1reWlReVB0NU1BcDB5dnlpSUVfUDYzN3hLQWIybWh4b0ZlYy1RRmJiYjRtN1FYMFVxQ3RmbnFzeVA?oc=5\" target=\"_blank\">링크</a>)</li>\n        <li>[2026-12-19] 진도군, 해상풍력 집적화단지 ‘군 작전성’ 해결 총력…해군작전사령부 방문 (<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE9HUnRmM3JwcHhrWHZxOUdZUlVQZklOb0hlZTB0V05XSEFfNHp3Sk0xems2bTg2VnZELVlkTTNMSjMzYkN2NVpmc1cxSDNTMHE4ODEtTXJnTEdZLU9xRjlLR21Kck9ZQURkekpF?oc=5\" target=\"_blank\">링크</a>)</li>\n        <li>[2026-12-19] 진도 해상풍력, 마지막 관문 넘을까…이재각 군수 해군작전사령부 방문 (<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE94bGdBNGlDcmdkM0VkVlF2cWpPLWdid3cwa09WV1pQUlVZNWRLdERtMlFoYmR5TlFEU1NUZ0NxQ0JTX1BCb0hCOFFOa2dRU05wSk9RcWlBMUlQQm15dGg5LU5sME0?oc=5\" target=\"_blank\">링크</a>)</li>\n    </ul>\n\n    <b>[해외 이슈]</b>\n    <ul>\n        <li>[2026-12-19] Off Jutland's coast 72 turbine towers stand finished at Denmark's largest offshore wind farm... (<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE5VaG9aUkJETHN4bUE0UDVQRUZuUjlCV1FFNjBSZGR4SHJwTWpDY0NFVUZqWWlLenBkREVIWlNqRWRtaFJQQlVzM2VpZWwxZDhiLXRxeWx1d1dlYUJ0Sk13cWVlbHp6QXpreUxfQzdn?oc=5\" target=\"_blank\">링크</a>)</li>\n        <li>[2026-12-19] New York, other states sue Trump administration over $1.22B offshore wind buyback (<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxQal81eGRrQldWdDRKRGZGYjlId3dNb1poUGVaTnQ3MzNGSDdpMmFpLTB5LVpvVmtiSjNUZ3ZnWGdTeU1yUlFMRnZLbmw3RzFmVVJrVW1fVWxoeUpqTTJHYmh4ZFVfTHVpMGVhZEhBelcxTU1NRDNoTndNRG9mejdBOU5FQUZqbTAyYlBxWkI4NzFaWldXNndKa3BYUkZVS2VQUkx1TFdtb0xOaTQ5a3lhTDZYQQ?oc=5\" target=\"_blank\">링크</a>)</li>\n        <li>[2026-12-19] Colombia’s offshore wind ambitions meet communities wary of broken promises (<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxQcEFSbFVFcmNRNHdKbnlKcVhnQWRuMWczSzVSU0JBTnNzckZBdFdpRmVUeDNOdDdtLTc3OE9lVHBpeVA0QWRLdWFhU3NkNHpRUWM2MTJlR3dIUjk0X0JyZTBhQW9BaVdWbWM4T2JSd3g0T2VvUVZ4Y1hTZmI1d09SZHY1Z29GdkRrbkROU1dZZ2tVaXhsekFoZUJRVjVrTEJhSVdLeERWeTZEaHktSUHSAbMBQVVfeXFMUE5VU1UwNF9EUFNxRW1qakE5YW5fdU41S1ozWGJxMi10dTJzcFNsaFIyYy1udmFqS0MwVDVyN2lZLWFhbEJPTWlHX0J5bEVEaUwzMDdJQjhRZDB3X081enhydlF2cElRYXFjaTlTckdBbEoxdTE1enhsZmZVVy01dnp4bEdpY3NaZ3lYMEZEWmpmUjF0RHhSZTZkM2l2dUFjeHpNcGI4QVo3bTBaQU9idHFBNVk?oc=5\" target=\"_blank\">링크</a>)</li>\n        <li>[2026-12-19] 1.4 GW offshore wind farm starts producing power with 85 of 95 turbines installed (<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxNTmtQbnF4TVlPWXlkSWRhRG9XNFRPVG92Ui15NWFpMEN5NHZyaEQ5UTFQT3p3TUtYTGg4dTA3TGIzTi1oSm0yemh4d25Sc0VGQ0lQaGxCdVhSdjlGcE1KQXhwZHRuVkVCTTl1bU9CQVlJQzhQZG50VVYyd1QtdVN4SXJpNA?oc=5\" target=\"_blank\">링크</a>)</li>\n        <li>[2026-12-19] Floating data center will operate off Norway to show how offshore wind could power AI (<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxPSnRwZml1ODBnZG1HWlRqOXN4NnhsdmNVQ1VFMkU4d1ZFVTNta3d2Zmo4STlSaWpSbm1rdXRfTWZjbnVxUXNiejNGVDEwcmNtNEJ1NWRiV1l5NkdndHJSR3kyRVdVblZZVElDUWdaazhqT2NsT090WEdqUFRLSjZoN0xUUQ?oc=5\" target=\"_blank\">링크</a>)</li>\n        <li>[2026-12-19] Japan To Boost Offshore Wind Power With Financial Support, Nikkei Reports (<a href=\"https://news.google.com/rss/articles/CBMi2gFBVV95cUxQTXdMYTltRW1FdDZJT2RiT2dxdnh3cVBubVNBcEVGZDRfeHViR09OeTFRTFBtZHc5bTB0eEdPbkNrem91TFFwTi0yZVp1THFFeU1mZzJTQlZZQkZNX2RocV9GYzR0Y21DOUxBbmh4VjVOWXBaQk9ZRjhUcGJTQi1VYThNMmpkSjR6dVNaVjc0U1hVcHlvdHhhMnpEX3R0MHpZaXhGR2lrR0U0TWlGS1h0aGtqbXp2WV9TaWNyVXAtWlB2aWROUkJIQ05tRVNtVkdWNy1nS1BOX1d6dw?oc=5\" target=\"_blank\">링크</a>)</li>\n        <li>[2026-12-19] Ørsted starts up third North Sea Hornsea wind farm (<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxNZ05qQ21uSUt0UEI0NzhkMzJaekQ5WXFyYW16a1RaNFpFR0FJUmNwOGpCcjdZNXZjUzNETzlXakV2YjRmT2tSRHBLMUl1RTZva0tXM3lHNjR2Y0Z6N3pENUdQcDE1ekZ5VU9MZ0lZTkc4ZDVRRkgwWDB3djh5bnE4akdPZlZveGhiQTUyY3FfaGlQUlFEbDNwaW1kdHlla3c2SFVTTGYxMXVoa2Q0Y2c?oc=5\" target=\"_blank\">링크</a>)</li>\n        <li>[2026-12-19] TODA Corp. joins Pentland Floating Offshore Wind Farm new partner (<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxQQVZkM2t3MHItN2pfblNOZjBsZjZXdGdqZDFOLVJMR0VCWVd3YmlzaEkyYzBlNFZITVJ0SnZQNl9nNTN1ZDVRczdOczBlamtqNjFEZi1kektQTGZWN0w0WUpYaWF4SmJwTWlJVUxUeFc4dXRfc0NPU2tjUjRGYUFMcFVFYzFXVUFxTlhhSmRSY0hxMzJ0NEdHdXQzSHhIeUdzZ28wbmhZQzRGNDI5?oc=5\" target=\"_blank\">링크</a>)</li>\n        <li>[2026-12-19] Northeast states ask courts to block offshore wind lease cancellations (<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxNd0dHUWhyNk96UGlaakNGUE1uY2l6bElDNmU0dTlCWEI3d200ZHdJUTEzRzFJbWxhcloyRVRMcWYxai1IeUJnemFzNVFTNnBXOFBWNklfZHpQUkR4anR2VHY5SlZBYjRaUlNLc2ZVazFOYU9adEVSVGRuWFd0QUZfVVZ5TVZBaS1JTmh6cFZidHgySGl1d20tMEQtRmNRRlNqMUM3a0UzWQ?oc=5\" target=\"_blank\">링크</a>)</li>\n        <li>[2026-12-19] Skyborn Set to Join 1 GW Polish Offshore Wind Project as Ørsted Sells Its Stake (<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVVpGQkVsMlJmeHBQR3pjSXhuNUpXLVRpbkVBV3oxNjRkVWNaT1E4YXJueXp3Vm9za2M5VEVwN2VVbjhXTDZUZG91UDUyVlNtMXhlbDVYQnZ4VjdzOE5pdnI5TFRYU2ZZeGdMYWYzQTdkalhXa3FYM1dDX0EtY2FRN0pzSXJQbEI3MnlZU3NKWnI4bGVTcm5ueU1FV2xrcmk0cGNOMF9GTFFoYW9aUDdxNEx1c05fME9zZW93?oc=5\" target=\"_blank\">링크</a>)</li>\n        <li>[2026-12-19] The 10 biggest US clean energy stories of 2026 (<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxOdmE2dWZBdXY4U3ZLdXZ0WjdVSVptR1lpaWpxRXVtb1YxYUxyWXhZckZaRjJXVWNpOG5ZRGFHZDBvVG9nbWVVRVptVWtHVmljbU96SjV4LUlHM25meVE4OWNmZUpCUnU3TU9XNjdZMl9LTzM4Rmg3QjktY2QyNy0wbXMzcW1vQTlLM0FydWNxNA?oc=5\" target=\"_blank\">링크</a>)</li>\n        <li>[2026-12-19] Yes to Wind: Sierra Club, Elected Officials, & Partners Celebrate 10 Years of American Offshore Wind Power (<a href=\"https://news.google.com/rss/articles/CBMi1gFBVV95cUxNM2VCNzc0dzhvTUFmWm92enRhNjR2MHpQczRNSVRoNlhka2ZwTVJXWHY3cnlkemZWc041d3kyNzB5RUxkWjBkcFZLNDl3YXNRc3l2a1dxcVdUSmV1R1hFQXdFS25rWEJmaVRMaDZaNm1vc3NkQ3pHbW01Y2paeHJEUG1QYnZHWE1JTEpDWmVIUFdscy0xeC1zTTFtWm9xelEwcWx2TmZKeVhfY05kZ0hxLWNjQ21CRlhkaUo1X2pqM1VFQjhrci1WdEdLa0pXZzgycW5udjlB?oc=5\" target=\"_blank\">링크</a>)</li>\n        <li>[2026-12-19] New York, other states sue Trump administration over $1.22B offshore wind buyback (<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxOZDEzTzdfZ0hQTlZ0bWR6Y1c0N1ktRHVKLWp3QVdOc2dGamJaZ1RYalpIcjAxTVBKODd1aGEyVDNqUUxDSGFMTERsUVFsN2hNQk9zUW11dF9uSndCX0E4WVJzbnJUSFFGYjhYb0dkTWE0eTFzM2FUaWRnSWcwQ25OOXJlQlpud3BIdXRLcktmVkhrNVNXSVYwazdJU0VUN1BGWThF?oc=5\" target=\"_blank\">링크</a>)</li>\n        <li>[2026-12-19] Floating data center will operate off Norway to show how offshore wind could power AI (<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxPRDZld1JMMi1HeTBaYTJDZ25HcTVSQzdVcGpTMUd4Mmo2d3BwT1lhQ2h4WkM5VDhwNkYxcnNXck0zRU5nMk5fODdOWUVudXRXYU5UblU4YUZxZmZOMGhZV3cyZ0dpbWdnNkhxR0xzTGFjTjZITWFfSUxLV3ZvUF9mSmoyUVFvTFl2eWFZLTk1OWNVbzRGbGE2Tw?oc=5\" target=\"_blank\">링크</a>)</li>\n        <li>[2026-12-19] Two offshore wind farms cut New England wholesale power prices by 7%, analysis finds (<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxPLUFrcU1ELWdIQ2tyNkxXczhfUkNJcmNWTnNocHJYMzJBeTVGUnRLTFZsTFFPNE85YVZwdzh2R0MxcTgtTW9UcEFsX0h4dExyM1g5NVFvVFNMeFdTNTFYVzhWdFZWblc5ZFhvVl9xZUYxbkpBTzR2MldXUjdrRGVaeG1qUkRrRGs4Xy1aOFA1TnlvYlJJMG1zb1RB?oc=5\" target=\"_blank\">링크</a>)</li>\n    </ul>\n\n    <h2>산업 시사점</h2>\n    <ul>\n        <li><b>글로벌 성장세와 기술 융합:</b> 유럽 및 아시아 지역을 중심으로 해상풍력 대규모 단지 가동과 친환경 철강 사용, 그리고 AI 데이터센터와의 전력 연계 등 기술적 융합이 가속화되고 있습니다. 이는 신재생 에너지가 단순한 발전원을 넘어 미래 첨단 산업의 핵심 인프라로 자리 잡고 있음을 시사합니다.</li>\n        <li><b>국내 인허가 및 규제 리스크 관리:</b> 국내의 경우 인천, 진도 등 주요 지자체에서 국제 협력과 군 작전성 협의 등 프로젝트 추진을 위한 막바지 관문을 통과하기 위한 노력이 이어지고 있으며, 성공적인 인프라 구축을 위해서는 관련 기관 간의 원활한 소통과 규제 해소가 필수적입니다.</li>\n        <li><b>정권 교체 및 정책적 불확실성 대응:</b> 미국 시장에서는 행정부의 리스 취소 및 바이백 조치에 대해 주정부들이 연합하여 소송으로 대응하는 등 정책적 변동성에 따른 법적 리스크가 대두되고 있습니다. 따라서 글로벌 신재생 에너지 투자 및 관련 기업들은 각국의 정책 변화와 법적 분쟁 리스크를 면밀히 모니터링해야 할 것입니다.</li>\n    </ul>\n\n</body>\n</html>\n",
+  "lastUpdated": "2026-12-20",
   "keywords": [
     {
       "sheetName": "국내",
