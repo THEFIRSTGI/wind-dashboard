@@ -1,13 +1,73 @@
 {
   "kpi": {
-    "total": 7853,
-    "domestic": 4565,
-    "global": 3288,
-    "todayNew": 4,
-    "todayDomestic": 3,
-    "todayGlobal": 1
+    "total": 7867,
+    "domestic": 4575,
+    "global": 3292,
+    "todayNew": 0,
+    "todayDomestic": 0,
+    "todayGlobal": 0
   },
   "domesticNews": [
+    {
+      "title": "풍력발전 날개 결빙, 풍속별 발전량 곡선 바꾼다 - 비건뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1LRGZHNG9fTm5HQ0E1Z1dONEZreUNDSzRTWExyQ194ZEozeEl1WGcxOTBPdEFUR2lIQjdXTklDVDNQUkxoM0dWSVFEWXlFdEp1NE9tXzRYYmdiSU1fWGs2ZUtZUk1YQQ?oc=5",
+      "date": "2027-01-01",
+      "status": "신규"
+    },
+    {
+      "title": "[ESG특집] 유럽 해상풍력 사업자들 취소·연기 경고…한국 공급망이 봐야 할 신호 - 데일리연합",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5KejZFc3A5VHZqa3NyMEhvXzJkNGxUVEtjZVlqXzgtekpwc3lNd3NXU1RUVWxUSzJIb1JYMndHVWgxVmJrQk9HV05WMFNMSGQ5emZ0ZU9GNzVoWmc?oc=5",
+      "date": "2027-01-01",
+      "status": "신규"
+    },
+    {
+      "title": "해상풍력도 국가가 입지를 개발한다…전북·충남 2.5GW 시대 개막 - https://www.climatepol.com/",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE50NkFRQVp3ZWFROGlUR0M0NXowNmtVekxTZC1ZYXZGcHhZR3BjdG1hTzlFU1J2WVZUTzBDT0I5VDMxOXFtNzV1UXZrWlhBZlJ1dVRMRXpJTHJaRWtwRWV1QkdXUHJybFNjVGNETg?oc=5",
+      "date": "2027-01-01",
+      "status": "신규"
+    },
+    {
+      "title": "풍력, 에너지 안보 강화·지역경제 활성화 등 다각적 효과 창출 - 에너지플랫폼뉴스",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1UZ05pS0c0OUlsRjczYXZCcG5tZ1JCeXc0ZEwxYUV0bGE2MnQtZENQM0pMcDZfcjBldjR0UnN0ZjFjMXZQXzhhM2lJTXlZTzUzZ3NXbjNkQzJtVzA5eURxaE1sb2w2T3V1Z1lFZdIBcEFVX3lxTFB6RkNFbDlSUVVtNjJhZDdwMm8wVkJ5ZnlEcENOQk1xMjd6MnJjY3hTRGMwaXFNNTh1WFRhemhBTkZvakVWRUNlMVlBNWNzWFBRbHlubHV0WmN1eTFvOTNNV3JYNUQzSURQRVh0cmM0a2w?oc=5",
+      "date": "2027-01-01",
+      "status": "신규"
+    },
+    {
+      "title": "부안 해상풍력 예비지구 1.5GW 지정… 전국 물량 60% - 천지일보",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBLYURzcWJ5b0RMMlVlQ2dsZVBEZkt2NnAwd2huSko1YmFQQWNZemoxdXRtTFJ3TWFuM1d2dFU2UkszYkxuMUZJNXN1TmV0MUF4b3BMejdMbFUzM3NCQkIzbEdfdHFPRy16ZXc?oc=5",
+      "date": "2026-12-31",
+      "status": "신규"
+    },
+    {
+      "title": "내년부터 100MW 부유식 해풍 실증…공공·기자재사 합작 형태로 추진 - 에너지경제신문",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1yY3BKV1NpTU1icE9ZVDZhb2JadEo0R2FhbUl6aWxCWEFybGI1R1B4RGR2VW5paDVrSXBoeWpHUjVlVkFZRnZDN0d4bXpnVlVDYmRJb2ZuUTdXZkk?oc=5",
+      "date": "2026-12-30",
+      "status": "신규"
+    },
+    {
+      "title": "[분석] 해상풍력, 민간이 좌우한다 - 에너지데일리",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1Ga2g3WTVvX2E1S2NyenA3Mi1nMmpTZFQ1ek5FSFpHTXZCNEtIVE9ablh0T0JQVUdrUUp5LTBYRUZESE55VWlhdURwRVhHSnRBLWZWZjZUQWYwbjBaU3FtbTc4dkFrNDBDMXdFVDdiV2tNZw?oc=5",
+      "date": "2027-01-01",
+      "status": "신규"
+    },
+    {
+      "title": "[인터뷰] 소동욱 한국서부발전 전 풍력사업실장 - 투데이에너지",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE44YWwxWVN0OEtsV3RyMms5cWxTUGdXc1BMWFZySDlWaE5sMzYybmxlYURNWmtod0l2TEFZSERhRXN0STRkQWswMmUxaE9NaG5MM3V2aGFUaThoZmNGMDV3SzRGS2l0NFRyb1JPSmxB?oc=5",
+      "date": "2027-01-01",
+      "status": "신규"
+    },
+    {
+      "title": "사업자 부담 대폭 낮춘 추자해상풍력, 이번에는 입질 올까 - 제주의소리",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5HWnppWUZzN210YXFEc2oxOTNpWVFnZmJiMWZ2THA0NjdpR0w0UVg0c0ota3l2VU1lb2N4M0VOX21LSlQ5c2RhTTJicUpwMTJVU1M4d3h3d3hmeXNTVVVlR3ViaTFYNEVwR1Bv?oc=5",
+      "date": "2026-12-31",
+      "status": "신규"
+    },
+    {
+      "title": "HD현대일렉, 신영덕풍력발전에 EPC 공급…2225억원 규모 - 서울경제",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9vMmU1RUpELW1aYjR1T1RoTFdwMnJKT2d2WmJSQ2l4N1Nnb1FMbHM4bllnWTFXeUJQcm9Yb010OXZncXVqMDl6OE5yaEFxdnBRQmfSAVNBVV95cUxOUTBUTzhyRzJhTE1laWxVZFVyVEVWZWVZV0ZBSWpZZm9Zd1pqeWpCZ1NVbG5ubDFTLXNIRzBkMHQ0Y2h2X1JQTWxRMTJUYWhQVlM3bw?oc=5",
+      "date": "2026-12-31",
+      "status": "신규"
+    },
     {
       "title": "풍력협회, 풍력산업 발전 기여한 숨은 공로자 찾는다…장관포상 후보 모집 - 에너지플랫폼뉴스",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBrY08zSWJQUE1NdkJIOW5CYTVtSlpReW5XS3VOWVZ1MVRpMFRCZ2NmNS1NVzF3LXprYVU3SldUSjROcnFONnhzbUhsR0hiOWxmR2lVeXVBbjlUSlQzNzF2UXFfRG13dW03aUFDSNIBcEFVX3lxTE9XaThVUVJ2Rnp5bkxpOVpxUEk2b3B5TjNYWFdWTUZHcXZKbk5zc2tIc1hpSzhOYXhoMkZnczRWekVuLXJ6SkxNT25jYUdNb2l1cHlKdzBRSXpreUZvMG81aXhZdG94dmFvZU1xa2VCMTE?oc=5",
@@ -1747,69 +1807,33 @@
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9pZGF2YVpVSDFGdC1oU1FTbC1fS1BVamttOElRWnFSMExJcVoya3B2REhWOExmSG5iRm16c3FsdGxvekFDQ05sT2JSQ1pYZHY1cFZrRlg0VnEzaU9ORVhyOU1WS2lnRnJG?oc=5",
       "date": "2026-12-10",
       "status": "신규"
-    },
-    {
-      "title": "NH증권, 증권사 최초 전환금융 실행…육상풍력 개발기업에 자금 지원 - 뉴시안",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBrT1RVcllYUDV4RkRzYWl0ckJSSFFLMjQ0NkNiX0NWbmc3OGU2YzRPTW5DZi1IeVo2YldtQ2RJckVxQVRzWnI5d3dOaUQ4VXZhVnUyZ3E2bGtFamtENWhKZ2VUSmVwSXZJOEZDdA?oc=5",
-      "date": "2026-12-10",
-      "status": "신규"
-    },
-    {
-      "title": "군산시 '해상풍력 전주기 산업생태계' 조성 탄력 - 전북도민일보",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5YX19VYUdwMnhOb0dWOHNVdnZjc09LamwtSHhSMjQ0QzBld2J6dWF0QXR1VzVRN28tSlNOSV9EV2R0VmpPbE1qTEtzY1pQZlhYcE53OTVKeHhObTMzR0twcU43M21uOHc4Mi1z?oc=5",
-      "date": "2026-12-10",
-      "status": "신규"
-    },
-    {
-      "title": "해상풍력 기업·연구기관 협력 강화...공동 R&D 발굴 추진 - 에너지신문",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9McVZIeE9aaDdYNHNUTW9xVzJLVVN0RXlVUWVyX2FKZl9fb1BzaFUzbm5weGl6SDBNald6NHozZ3BZSE5IMDBFdF9NTlhLUWk1QkY3RmQ1ZkxZcXVnZ2hCekVETWJ3RkM3bnR6ckxOYWQzUQ?oc=5",
-      "date": "2026-12-10",
-      "status": "신규"
-    },
-    {
-      "title": "저탄소 시장기회를 산업 성장으로: 히트펌프, 해상풍력, 전력망의 사업화 전략 - kpmg.com",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE12dkFiRWlvNF9pYmFJSTgtbGlfVlFrZ0ZFaXV5MDRJRVdzUDdJel84N3c4aDhHVXRBMWFaOEtPMVM5NXg2YklvX0dmeFY4dWRpWmhUaUY1eklQaTlEZVJtZC1ibHpGdG1yejhRMW9Lc04?oc=5",
-      "date": "2026-12-11",
-      "status": "신규"
-    },
-    {
-      "title": "NH證, 증권사 최초 전환금융 대출…육상풍력 기업 지원 - 메트로신문",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBFdGw5SkZGLWZkOWtpWGh1MEJEdlJneVVGdWJFdGR2VVJGYnBEd3Y2QkRwbVRleFBrYzlfeFBidGNrT2NuRE45WnZQVDdTVEtsRGZ3RVh2NFU2akw1MkdVYg?oc=5",
-      "date": "2026-12-10",
-      "status": "신규"
-    },
-    {
-      "title": "한국전력 해상풍력사업처, 신안군 사회복지시설에 생필품 전달 - 아시아뉴스통신",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBVQlFWeDE4aThqMG5mQnZyaFZ2Uk16ZUp2NGw3c2xEdF9WTm9JcWxkcHJxTHgzTzIwUmFBeU5MS1BOYVc0MVl1TlZNUGtZVW4taW00WVBBdWN6QkU0X20tWGc3RjhNbk5tblRua1pHNEpkWUZz?oc=5",
-      "date": "2026-12-10",
-      "status": "신규"
-    },
-    {
-      "title": "“녹색에너지연구원, 해상풍력 기업과 협력체계 강화한다” - 에너지데일리",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB0WFlTSkIwcFpFdlJ5enVDc05yTTFfYmdzMzczczh0cEw2bEJzTzNxUkxMWHpUa3hxdVJscFB4VFY2eTdjZ1hxRFhFeXVPSUFPVFRCSkxfd2FrSFR4eUV0ZjFjamhGU0EyV0ZrYmV1XzVUUQ?oc=5",
-      "date": "2026-12-10",
-      "status": "신규"
-    },
-    {
-      "title": "\"여기가 한국이라고요?\"... 해발 1,470m 능선에 풍력발전기까지 어우러진 600만 평 고원 목장 - 아던트뉴스",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0tMngxcGtHRWpxSHpwb0RjZzJuQW5tUi1fTGV0dmpvc2EzdWFael9mYkhKcjNIdG1QMkdLT0F3WFYxSUNpZHgzeEk3Y2JhWDA4eWVBUjBNOERFVlpoT21SQmhLTzJINXptR1RkaDlLWdIBc0FVX3lxTE0wLXBzMW1fakR3aV9MMTR2LURucEJlcEZJNDVMdHgzQy10SlVrZnJDZlVmd3BGcjl5WHBNd09sVHRGMnZHbVVTLUFyS0ZJQlFtdi1Ba2V0SDNPUnRfaVVQMGNyQTR5RmhjeGlDaVRFeUNjdkE?oc=5",
-      "date": "2026-12-10",
-      "status": "신규"
-    },
-    {
-      "title": "풍력산업협회, RPS 제도 일몰 앞두고 대응 방안 모색 - 서울경제",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBlWlppX042enlGRXVPSDlYR0ZVbnhDRFpnMG5JZWN5MHJjZ0RvNmhNS2JSZVo0TDRldHVDdzVDSS1MTi1Ca2lheWRONXhvMkNFdHfSAVNBVV95cUxPVWdYRDZza2FZLTNsd0FVR3FOeDJlUTB6TF9CcHh5akRIQXkwc0UtYkxQd3h5X3NoUnlTM1FJeHQ5ZTVWTXlXWWVSWHVWYWMwa3VPMA?oc=5",
-      "date": "2026-12-09",
-      "status": "신규"
-    },
-    {
-      "title": "농협생명, 풍력에 380억·태양광에 300억...기업 재생전력 확보 '마중물' - 녹색경제신문",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE84NEMzMFVCUm1vZVZHdGRBSno1SU5QYjBjdVpDdjc1Y1JUbVlVOUNSRnp5Q2RlTVkxY3FZWXRPd3UtZnJyUFpLekdsYS1ZS3U4Rlg1dVhBSWQzVzd5Q1MyXzYyNml2VEE4?oc=5",
-      "date": "2026-12-10",
-      "status": "신규"
     }
   ],
   "globalNews": [
+    {
+      "title": "Philippines seeks to advance offshore wind development - Windtech International",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVGNlYS1la282NjhDejdNOXFqbXJuRUhjRTdUUnloTW5oODBKd1l4SllBQTZFUzVGRTZmYVd5d1NrM1V6eVFoMnFiYzRMR3V2Wmw4RWhGZnlReU42WWdPbjk2M1c4dXd6eTVJbnZpdHpKdkFWSDUxTHZucHV4OE9fWTRHUWRUNjF2em5jMG1KdDgzT1VoeVJBdWpRNUwtOXp3Rkk2SnhzR1RNNjQ?oc=5",
+      "date": "2027-01-01",
+      "status": "신규"
+    },
+    {
+      "title": "To Lower Energy Costs, Support Offshore Wind - Progressive.org",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQc1I0UTExNVVJM3JLN1pPZlVFaEp2QXM4eF9nZTJmV2xXN2FjSXA1TnV5b3FjWEwxWC16MWZBWVZ1ZHFKQWpTd05nelhYQUhnZm9lT1g2VEQxdFBxd2FyTk5ZR0hhUWdrWTQ1blZ6RDh1dTZkX0FWY3VnNUFmaFRTSEdaRWM5YTgtNzlyal9sRUh0dWJoY1pN?oc=5",
+      "date": "2026-12-31",
+      "status": "신규"
+    },
+    {
+      "title": "Stereo Vision Improves \"Fly-By\" Data for Offshore Wind Power - Department of Energy (.gov)",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQS01aZms1T1d6N245RmFFU01yZFdCZGhjMl8wTUgyMHBBTHh0NGkyV2MwYzdsVktvQWxBNkpSRG5GRld3Y3ZvYjB1aG5DRzktdFE4TDVsalVJSXdoNHZBM3VjX0ZXSXI5c25LMjhoVGNybmpfeUhMRmdndDBYU2NiWGJHWU9yMXByckpNTUMzb29JMWpXZnFXVjJnTnM?oc=5",
+      "date": "2026-12-30",
+      "status": "신규"
+    },
+    {
+      "title": "Offshore Wind Turbines in 2026: 20 MW Turbine Starts Operating at Sea, 25 MW Model Reaches Production - Offshore Wind",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNR3BYS3hKTi1MRkdlQnMxRmc4Q3pkSFY3THJ1cjJubG9ZOFBZTlpuRlV1dDAwUEZtRUtNeXYtck5wNWJ1eDJiWGlwRGZqRmUwb1NyUjJhVEgwcTN4OGpCVzRRRTEyWDc5aHQtUTFEUlJEcmhqY0pNM2FsMUI4bW0tb2hMT0M0UUsxUE5tZ2ZQallpOEJzX2ZhdGZIMEtlVXE1UUhzU3g2QlB3R1kzRjc4Rm4wNFpZNVNCOVk1RnlPZWZGME9ocG8xWm5LVlgtcUVCVGlEX2hR?oc=5",
+      "date": "2027-01-01",
+      "status": "신규"
+    },
     {
       "title": "Inch Cape offshore wind farm delivers first power - Ocean Energy Resources",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWjdDY2FORUxJdS12UzIzczBvQTUyVWt6NlhuNjJNRFlGWkx3MVhiNjBLQjI0Y284RzI2bjJ2SVU2cEdsdVpoM01PZGRGSml1MG9hX2xBbzVNZUZFQ1RKcnlHY29nRWJLZFZpcFk1YTZKNDBna1QwenZySzRtS3NOWHQ5Mko3eGMxVHI5bC1TYVE4akJQRjVBSXFzcw?oc=5",
@@ -3585,30 +3609,6 @@
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTkVNc3E1bUo3SmFmc3hfd0tjaDU3b3JRMTNPTU1aMHFBQ2lkbWZSZy14QmxfOGpJQzY5WHpCR1lvVGxnUTdyVHg1Q0pReVgtajRjOW80WXVPRDFieExrVF9YRGhaZEJZUmFpSmtscmxNMHZveF9vcWZTR0VjUGZvRQ?oc=5",
       "date": "2026-11-29",
       "status": "신규"
-    },
-    {
-      "title": "New York Bets $228 Million on the Future of Offshore Wind - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPd2lRaWpkZ0J4aXhDY3BwX0xqSXQxdmNVSVdyc1U5WUFUNGF2aFVPNmxMWGZzZDZLeDVTb0N5ZUZLWlp6NXpzbVFWbnZCWnk1cEJSSGNhaVpwTUxmOHJuYWktbGYtbGlhUEJiOE9yMENOdkk2bTNRajNWOHdQNHpMZTdaMXhoemswUi0xOXhn?oc=5",
-      "date": "2026-11-29",
-      "status": "신규"
-    },
-    {
-      "title": "Netherlands opens tenders for 2 GW of offshore wind capacity at IJmuiden Ver - Windtech International",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVHlUWG1xeGVTYmRad19Rd05jcnB2cnpTdDNWRzR6cC1qdFg2VjMtMjBjeEFpcXZKN2xjLXZ0QnFEX0VZWUdiM3g0QkJLMEVHRXlxTzNITkktbDQ1X0FIWkt4bF94RnZfY2xPS19aZGZobzdxeUZ2eC1taFIwVl9ORkRtc0M3NkVnOEJxcFloY2xEdWhFS19wZTBVbTBodWtHS1plaEdhc2tCUkdzbTVDMDFTSWJPdG42Vmd5QkJDaGhqeXBGN1I4RA?oc=5",
-      "date": "2026-11-26",
-      "status": "신규"
-    },
-    {
-      "title": "Azerbaijan, China Advance Renewable Energy Projects as Baku Eyes European Markets - caspiannews.com",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOZTg3NXp1dDlNOG9tSTRzeEVhRHBUdEhmWGJRTnc5SzFaaUF5V1hjenFfN1RJRjVBWnNWQUphaGYyTmktbHdIUkxmYXVtR29oVUlWU0ZWSDA0OHpOcXhLTG1LWlNHaGFGWDZMQmhjNVRaLTlGWDRMU1FaZGk2T01XbjZTdlA5NVVDekNjaklXSmF1bW1QdmZNazBxeXhKQ0t4Z0JOaTR3bkRoaDk2cEs5R0VhTkN0akhiaTVPZmRvNmFob3R5SDFVby0yYw?oc=5",
-      "date": "2026-11-29",
-      "status": "신규"
-    },
-    {
-      "title": "Regulatory Uncertainty in Brazilian Offshore Wind Shapes Stakeholder Power Dynamics - Bioengineer.org",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQU3R6NUw4MThJMjhucFZfWXNza24wZzVQcDh3UDVRNExPUHRtU1lxYkhGZ0RPX0RjdWhMTGtaNGRPQTNPU1BpNGJPUThIbWRueExVaFdsRXZOR3BCT0pDNlhwREplQ2hUTVJ2bFNVTlBtTUJuRDFTa19oOHlzUTNBb3VCTnM2U3B3aXhzaDFHUm45TFVyckJLTVFDTzBIRkxOb2dHV0hMU0YwX1d5?oc=5",
-      "date": "2026-11-28",
-      "status": "신규"
     }
   ],
   "trend": [
@@ -5241,10 +5241,15 @@
       "date": "2027-01-01",
       "domestic": 18,
       "global": 11
+    },
+    {
+      "date": "2027-01-02",
+      "domestic": 10,
+      "global": 4
     }
   ],
-  "latestReport": "\n<!DOCTYPE html>\n<html lang=\"ko\">\n<head>\n    <meta charset=\"UTF-8\">\n    <title>신재생 에너지 산업 분석 보고서</title>\n</head>\n<body>\n    <h1>신재생 에너지(해상풍력) 산업 분석 보고서</h1>\n\n    <h2>주요 이슈 요약</h2>\n    <ul>\n        <li>\n            <b>국내 해상풍력 정책 및 제도 개선</b>\n            <br>정부는 역대 최대 규모의 해상풍력 착공 목표를 밝히며 적극적인 지원 의지를 드러냈습니다. 제주 지역에서는 사업자 부담을 완화하고 이익공유 방식 및 조례를 수정하여 해상풍력 사업의 원활한 추진을 도모하고 있으며, 전북과 충남 지역 등에서도 예비지구가 지정되는 등 인프라 확장이 본격화되고 있습니다.\n            <ul>\n                <li>[신년사]기후장관 \"역대 최대 해상풍력 착공…12차 전기본에 재생·원전 조화\"</li>\n                <li>사업자 부담 대폭 완화…제주 추자해상풍력발전 재공모</li>\n                <li>이익공유 방식 논란' 제주 풍력발전 조례 개정안 수정가결</li>\n                <li>두 번 유찰된 추자 해상풍력… 도민 이익공유금 '연 1300억' 하한 폐지</li>\n                <li>부안군 서쪽 해역 해상풍력 예비지구 지정</li>\n                <li>정부, 전북·충남 해상풍력 예비지구 2.5GW 첫 지정…부유식 실증사업도 추진</li>\n            </ul>\n        </li>\n        <li>\n            <b>국내 산업계의 기술 개발 및 지역 상생</b>\n            <br>한국형 친환경 해상풍력 지원선 개념승인(AIP) 획득을 비롯해, 군산공장의 하부구조물 글로벌 도약 등 해상풍력 연관 산업의 경쟁력 강화를 위한 움직임이 활발합니다. 또한 지역 사회와의 상생을 위한 주민 이익공유 및 사고 복구 지원 활동도 병행되고 있습니다.\n            <ul>\n                <li>KR, 말콘ㆍHD한국조선해양 개발 ‘한국형 친환경 해상풍력 지원선’ 개념승인(AIP) 수여</li>\n                <li>풍력協, 내년 1월 8일까지 ‘한국 풍력의 날’ 장관표창 후보 모집</li>\n                <li>강성휘 목포시장 “K-김·해상풍력·선박산업 삼각편대로 산업구조 체질 개선”</li>\n                <li>명량해상풍력, 진도 기름 유출 피해 복구에 3000만원 기탁</li>\n                <li>곡성군, 91.6㎿ 풍력발전 주민 이익공유 추진</li>\n                <li>‘벌써 10년째’ 제주 한동·평대 해상풍력 착공 초읽기</li>\n                <li>[인터뷰] 소동욱 한국서부발전 전 풍력사업실장</li>\n                <li>부유식 해상풍력 실증은 2031년…울산 해울이2는 2030년 착공 목표</li>\n                <li>명량해상풍력, 진도 기름 유출 복구·방제에 성금 3000만원 기탁</li>\n                <li>명량해상풍력발전, 진도 해상 기름 유출 사고 복구 기금 전달</li>\n                <li>명량해상풍력발전, 진도 기름 유출 사고 피해 복구 지원</li>\n                <li>삼일씨엔에스 군산공장, 해상풍력 하부구조물 글로벌 기업으로 도약</li>\n                <li>풍력협회, 풍력산업 발전 기여한 숨은 공로자 찾는다…장관포상 후보 모집</li>\n            </ul>\n        </li>\n        <li>\n            <b>해외 대규모 해상풍력 프로젝트 가동 및 신기술</b>\n            <br>중국은 태풍을 견딜 수 있는 초대형 25MW 해상풍력 터빈을 공개하고 원거리 해상 단지 가동에 성공했으며, 미국 뉴욕과 영국 스코틀랜드 등 글로벌 시장에서도 대규모 해상풍력 단지가 본격적으로 전력을 생산하기 시작했습니다.\n            <ul>\n                <li>Crews lifted the final blade onto a hub 328 feet up some fifty six miles off Guangdong in deep water that normally defeats fixed foundations, and China's farthest turbine from shore started spinning</li>\n                <li>New York’s Massive Offshore Wind Farm Comes Online, With Plans to Power 600,000 Homes</li>\n                <li>Shanghai Electric unveils 25 MW typhoon-rated offshore wind turbine</li>\n                <li>Taihan nears 598 billion Won offshore wind cable deal</li>\n                <li>China just rolled out a massive 25 MW offshore wind turbine</li>\n                <li>China Completes 25 MW Offshore Wind Turbine Built To Withstand Category 17 Typhoons</li>\n                <li>Cadeler Lands Major Offshore Wind Contract as Scotland’s Inch Cape Delivers First Power</li>\n                <li>Inch Cape offshore wind farm delivers first power</li>\n            </ul>\n        </li>\n        <li>\n            <b>해외 시장의 리스크 및 환경 요인</b>\n            <br>유럽 일부 지역에서는 해상풍력 개발사들이 프로젝트 지연이나 취소 가능성을 경고하고 있으며, 대만에서는 환경 보호 문제와의 충돌, 미국에서는 리스 관련 소송 등 복합적인 대외 리스크가 상존하고 있습니다.\n            <ul>\n                <li>Offshore wind developers threaten to cancel or delay European projects</li>\n                <li>France Rescues Stranded Ship That Was Drifting Toward Offshore Wind Farm</li>\n                <li>States file more lawsuits over Trump administration’s offshore wind lease buyouts</li>\n                <li>Taiwan’s wind energy ambition collides with island’s endangered white dolphins</li>\n                <li>Massachusetts and Nova Scotia offshore wind RFI submissions close today</li>\n            </ul>\n        </li>\n    </ul>\n\n    <h2>기사 목록</h2>\n\n    <h3>[국내 이슈]</h3>\n    <ul>\n        <li>[2027-01-01] <a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE1wVFNiTkRqcURhMFJqUmxNbHlwSnhibU1pMS1fM1dScEZ1Sm1femRvZGNHbW5wOEpIRWw0SmQ1QUt2RDBoX1l6ekxaenRRR1B6Z3ZnYlBNTkxCRGxNR3Zxc9IBeEFVX3lxTFBBV1dhdkhZVjVIU0gzbDVGcE1TcDk5NmRqeDRqVi1qb09XZVc1SFJSalJXTU9aV2dGa1lMclNPdF9JRkVRN1BGYlBmUmhYTHpyT1gweVJzS1NmM0EzVndqM3V5Nkw4LVFoSHd1NkY0WFpvbmJVTl9xMg?oc=5\">[신년사]기후장관 \"역대 최대 해상풍력 착공…12차 전기본에 재생·원전 조화\"</a></li>\n        <li>[2027-01-01] <a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE9sZmRnWjZZbWpEXzV2Z1Vnd25GT05kbFRrOVp1TTNpVlJRT1VBNUVGa2JJQnhZZVdRQmpmTm1HR0ZJRVB5UGt0SkNoaVhmSThFano1WlI2X2NEVms2VFYtUi1kWDZwVUF3STg2MQ?oc=5\">[인터뷰] 소동욱 한국서부발전 전 풍력사업실장</a></li>\n        <li>[2027-01-01] <a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE42Y3ZCZkpHaXRZZU4xVmMza1V3MHlHTnZpNEtKb2Y0a3lycDVmeWZ3cVMtaGNIVy04cVYycVRsN3pzbVBLRU1rSzdRU1FLbWRnMW1Hd0lwM2k3LWxmT01vcTlnb1RXT0c3WFBV?oc=5\">삼일씨엔에스 군산공장, 해상풍력 하부구조물 글로벌 기업으로 도약</a></li>\n        <li>[2026-12-31] <a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE9raTBCcTZHZ3dTMjFnOG5oY05GdFRsSHczaXl1T2dwcVRVTVZEZDhMdTdqSDZpMXlvT3ZkWEhDZmVGaFAta2loeDVIR2lHRk1OLXFSQXF5dVRsQzB5SXJnS00ybDYzS096?oc=5\">독일 “해상풍력발전 적극 지원” - KBS 뉴스</a></li>\n        <li>[2026-12-31] <a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTFA5dGhlUElfODZLZldieFFxaGNfTnVWQ0pNREFsdWhnb1JWRmYtYkdPNFJ3LWhUeHlxTWNPMjIyTjZoYnU4bndoV2pBQV95UjVqREgzZmRvX3lmR3lJa2d0MTIxVjVZTGZuRllRcnIzeEY1ZDA?oc=5\">KR, 말콘ㆍHD한국조선해양 개발 ‘한국형 친환경 해상풍력 지원선’ 개념승인(AIP) 수여 - 쉬핑뉴스넷</a></li>\n        <li>[2026-12-31] <a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTFA4WDA3NEtuLVd2YUR6OTk1bXhvMW5LeV9SRWotUG02elp1c01naHBLMi1MRTA1SlMtbW5qc1lwNXNWQzBsckhQYUotSENqR1AtTVliWVdDUVJscy1uN3BMZUd0eDZVUlVxRURUSNIBcEFVX3lxTE9kazc4NmJSZzFNOE9Mb084UzBxTEE2S1B0TzQ0SHc4N0Q2cFA2TVZsNGQ2OHUxYUxYTE9xNkkxWkgtM3RTekk5LTlFemI4c0laVS1wUTNzeWJUSXhXYkF1ZkZYWnRzU01YRXZIcWFmS0c?oc=5\">풍력協, 내년 1월 8일까지 ‘한국 풍력의 날’ 장관표창 후보 모집 - 전기신문</a></li>\n        <li>[2026-12-31] <a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE5uVjczUE9TTlY4cVdTN1BadHllb0RWM01UQ1ZEay16cVdhWHdxbkthLWt2S3g2ZzA5U3dJWUxTd2w0LVFVZXl1Vm1HdWdWNUJNSHpN?oc=5\">사업자 부담 대폭 완화…제주 추자해상풍력발전 재공모 - 제주노컷</a></li>\n        <li>[2026-12-31] <a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE5kMzdLek9rSXoxQWNET0lLTENySDc4Vk9TeFZKV0QzNkg5elhjRDk0LXhVeFBfcDBleERkVzZ3ZmFYclhNRUpyX3lxYXhmekxMa1E?oc=5\">이익공유 방식 논란' 제주 풍력발전 조례 개정안 수정가결 - 매일경제 마켓</a></li>\n        <li>[2026-12-31] <a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE1STGd6Rm1TV0QzTUc5aFg3Vjl5Q0JjQ0dxNDh1T282RTJHM05SN016T2FrTHlaVXpSSlBNRFlnNG5kSE1sQUZVVUhKb2RmaHJ3UkE2RVZzTHYtQQ?oc=5\">두 번 유찰된 추자 해상풍력… 도민 이익공유금 '연 1300억' 하한 폐지 - 파이낸셜뉴스</a></li>\n        <li>[2026-12-31] <a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE0xWVBZZi05TzJpd2FnV2xYWU1ZcjdHcjF2QjFNdlFFQkJKTHpybVNuVUhzN29KUXRTNkhtRTFYUVBTb2g0XzY3dmxRZFdXSmR0SFg0d2xITElfRVU?oc=5\">부안군 서쪽 해역 해상풍력 예비지구 지정 - KBS 뉴스</a></li>\n        <li>[2026-12-31] <a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE0tdFRyVVZsWnZvanIyQWxZOXJEMjJaLWQ2aTktVTdtZ2MzekpsVFJoX1l6TkFFcEFPNGRyMzJIaFZkaDZ2enNINENIRjQyczhVZGfSAVNBVV95cUxQbnBtUk1yT3BuckF3OUJNQjJFNlh0N2lqTDQxV19FbzE0RzRiSkwyWjBieEVJcnFEQjQwNnRaZHgyVHJIRWs4SjlscWd5b3Nka1lNOA?oc=5\">강성휘 목포시장 “K-김·해상풍력·선박산업 삼각편대로 산업구조 체질 개선” - 서울경제</a></li>\n        <li>[2026-12-31] <a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE9TNGU3WDhHcGU3aFNPZHJwaGlySWRZUXpRUVk4Z1FrS29WdTBiNU5UTmJwd0VTdkRJQXlTMXYzMXhqY2stSC1fd1dnUkdfWDZMa2lxN09OX3lkYWs?oc=5\">명량해상풍력, 진도 기름 유출 피해 복구에 3000만원 기탁 - 에너지경제신문</a></li>\n        <li>[2026-12-31] <a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE9IOXo4U0VjVVZEVDVjMUNCQS1UM28wWWpvSWliOG9aQU1JQWlBTl9tOHZIelZHZmlCc0xBNFUxSTZRU0gwRG1yTGJVSkdNQ1VvSDJoSGhUbTI2dnczcUtldEtSX3BfZHhJUlE?oc=5\">곡성군, 91.6㎿ 풍력발전 주민 이익공유 추진 - 천지일보</a></li>\n        <li>[2026-12-31] <a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTFBMS2dhdTNWdlF1LTF1eWR3YWNkNTBsSF8zLU9aQmlSU2xpX0FybzROeUQ1RE9aeXhnSGhxQlI4bnJ2aF9XWV9LVmZxcGlOdGFKNE5NZEphWG5XRThYQkRUcDFUTHpYclNRaS13?oc=5\">‘벌써 10년째’ 제주 한동·평대 해상풍력 착공 초읽기 - 제주의소리</a></li>\n        <li>[2026-12-31] <a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE9HU0Nqb195Y1lhN2xkWXloRmhmZnM2YnA2UGJFM1NmVWd2TnNkUDF3SlA2amYzSXlfWnhqc0psdDVPbWVlNGJzR3F1SFhLQkRLQjFoU0RINThxUG5OVXBoR1NsdWtwcHM4TDVR?oc=5\">정부, 전북·충남 해상풍력 예비지구 2.5GW 첫 지정…부유식 실증사업도 추진 - 해사신문</a></li>\n        <li>[2026-12-31] <a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTE9PVlJoQ29BUF9aZ2JNSS0xSWlDeERoeFBQUjJ3VWl3MWVRd2drYVR0WEhqWkVVWFo5cmxOS1NHMDFkQ2laOHFMaEY4QlF3ZlJxTHo4TWxjWWZVZFRqWnVkbWdFc3FGd3ljQ202cHhIQThaV2M?oc=5\">부유식 해상풍력 실증은 2031년…울산 해울이2는 2030년 착공 목표 - 울산저널i</a></li>\n        <li>[2026-12-31] <a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE5WT3dDTE5CbEQwamFlQW5WdVAyak15NXRVRlF1U3QxamxrZUFVdUdpcmw5Vmt1SFFPN3lGQkRuM3lqeTFyejRZaHRwaWM2d2pmMVFTYzA3ejRpWThpVUl5V0tELUxxTlJRRThPZdIBcEFVX3lxTFBHMDNwUm9sd0xuNnVGRWFiTTFnc3pZZDBLcHp5Q28tZE8ydVFzVUVFT1NFU3ZHTUExSTdyMEhjU3lsaG9Jb1ptUElCSGh5ZUR2VTd4NWxkcmxkQ1U1b0xMSFBTOUItOEljempaOUNIN2k?oc=5\">명량해상풍력, 진도 기름 유출 복구·방제에 성금 3000만원 기탁 - 전기신문</a></li>\n        <li>[2026-12-31] <a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE5hZ2dqUEQyU09aY05fS1NnbzdoMjBycW91YUphalBDYWNJS3Ata1oxLUsxOENEQXA1T2FXT1c1OEVxVE1XOEcxZzc5LXVhbldEMUhvOXlTWG1adzFfUGp6MkVTZFo3NktRZUE1aFozZF9XUQ?oc=5\">명량해상풍력발전, 진도 해상 기름 유출 사고 복구 기금 전달 - 에너지데일리</a></li>\n        <li>[2026-12-31] <a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTFBKME1YaExyOWNhUVNwazZQcXRvNThyVkNBWEFUdVhaaFpyYnhaYi1VWE9YVzNseDZ4aTJqZnV1Mkp3cmtSdXo0d3lILXJNSEs3TFRmQjZMeWlFR3dGTHFpbHBxYkw?oc=5\">명량해상풍력발전, 진도 기름 유출 사고 피해 복구 지원 - 일렉트릭파워</a></li>\n        <li>[2026-12-31] <a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTFBrY08zSWJQUE1NdkJIOW5CYTVtSlpReW5XS3VOWVZ1MVRpMFRCZ2NmNS1NVzF3LXprYVU3SldUSjROcnFONnhzbUhsR0hiOWxmR2lVeXVBbjlUSlQzNzF2UXFfRG13dW03aUFDSNIBcEFVX3lxTE9XaThVUVJ2Rnp5bkxpOVpxUEk2b3B5TjNYWFdWTUZHcXZKbk5zc2tIc1hpSzhOYXhoMkZnczRWekVuLXJ6SkxNT25jYUdNb2l1cHlKdzBRSXpreUZvMG81aXhZdG94dmFvZU1xa2VCMTE?oc=5\">풍력협회, 풍력산업 발전 기여한 숨은 공로자 찾는다…장관포상 후보 모집 - 에너지플랫폼뉴스</a></li>\n    </ul>\n\n    <h3>[해외 이슈]</h3>\n    <ul>\n        <li>[2027-01-01] <a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxNMHNpdTMyOEg4QnVwMS1lUGpiamNDYUJoc0NQZjlwanRyZWFQZ1BkUmVYYTR3TGhPZ2hYcDN1eWpycUQzVThGbDVfeGNjcmNiVXNjT3ZwejZuTk1fbUxJNHR4TGo2NnhsWGdYUkl2QWhTcVlYR1c0LUt6TWxuU1g4c0tWNTVOcnJTelBQWC1vTUFuZVNiV0dQNFI3V1ZSQ1ptaktVRG12bkkxTTg5R3VWTg?oc=5\">France Rescues Stranded Ship That Was Drifting Toward Offshore Wind Farm</a></li>\n        <li>[2026-12-31] <a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTE5UZGwtSktrV0xEeXJabHc4TjdENGY1THU3eFRsZmI1eFF6QWhYeVZaOWZ1N2dzdGhuMTltVDlXbTJhN1ZKdm5mVzJmN1R2c1VxOEZKUHNZdGdmb2NoNDBFTk40Vm1JVTRfWFFkWjlKVVc4THM?oc=5\">Crews lifted the final blade onto a hub 328 feet up some fifty six miles off Guangdong in deep water that normally defeats fixed foundations, and China's farthest turbine from shore started spinning</a></li>\n        <li>[2026-12-31] <a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxPMVVqYnZhNHBHaXhHblR0REtIMFlsN2UxZFRkZjd0Nl8yRHRodEJ2MWFoZE1SamppeWNwS0F6UHl0WnlzV0Y5TGx0ekgwZjBlaktfUzhzQlhpazNiQ1NqUHJ6TEdpLXV5b2k1MlRGYlBtaG1obzZPSXpXSGI1NEtVQ3VkXzJxTU1sYzhMVlR3Z3Q1aWdL?oc=5\">New York’s Massive Offshore Wind Farm Comes Online, With Plans to Power 600,000 Homes</a></li>\n        <li>[2026-12-31] <a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxQU1EtUEdhc2FtRjk5TzEyR0syZFVQdFdqWWxKUUNXdUIxVVVPU0FMeDdydmVCOEg0amdDX2V5aTJhdFpwYXotNTNoOHZFeXVKanhBUHZ1czlCbVhLZFAwQmhwSTJOTGdELUhjc3VzMXFQY215d0lRLTlEYmZCZnB3N1pHWTh2WU94LVVNTHBn?oc=5\">Shanghai Electric unveils 25 MW typhoon-rated offshore wind turbine</a></li>\n        <li>[2026-12-31] <a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxNMXdzaHIyTDgtbm9Bb1V6T2xVSHZ1SjBoUGVONjF1NHExRVVlTWtBZHF2RlBZczhlNElIOXBpOEJlNm1KRlpKM3d6ZlNQZHpsdE1mS0RfRTRwY0xPOEV6cEVlSlF2eVNDaDRwQmJUTWtpWEF6emVHd3hTY3V5WjE3SDVCdF9lclRENzViQ045VVlDR045MjdLV0NIaEQ4UDVy?oc=5\">Taihan nears 598 billion Won offshore wind cable deal</a></li>\n        <li>[2026-12-31] <a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxOSDFwTFkzRGZuWVpXVzlJYjBIbVk5T0Mya2RfcVJVaXFvRDkxV1RNZzRMcEd0ZHJDeHNmSFE1NlF3dG5SRHo3UVp2UEU4ZjZocVJOd2dIc1NuejA2Mm9tRWVoTGhsT1BrNlVrLWVBMmFJcUptNlh0RHBEZFM1b1pXajEtcTI?oc=5\">Offshore wind developers threaten to cancel or delay European projects</a></li>\n        <li>[2026-12-31] <a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxPU242aU8wV1IteVF4SjY3bTJ0ZkczbzhlSGZKS3pHZDVpMHZkcGZDSGx6ZjE5amVtTEltZnpBb0MtdWRXZzdQN2wzYXQ4Sk5kVDRtTVF5WVRLNkhRSm1SVGx6eWVfOFZfbWdmVVRqYzhuY29jVGRxZlgwRVM4ZExpOWdvWmZYeFVzWE9Sd0V5Wjh5NUJjQ0E?oc=5\">China just rolled out a massive 25 MW offshore wind turbine</a></li>\n        <li>[2026-12-31] <a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxQR3R2N25TTkNmd1JYU0NoWDhzSGJ6WTZ1TXFmQlA5NWFsa2pXczdvdWdvWERUQThaVG01OGF6dEZ2V0Q5YlF5RkUxMlFSOE8zZXR4WkRFOVVTUW8temNWQnYxcEMyWHFOUXFROC1sTGFmV2ZyTEw1N3ZWeHFnaVEwZDNsUm44ZjhRSi1YMkhCZnU4eGVWV2tVcGg4X0VyeFpfMlJoekJYTlNwSnVBN0c0QmEtLVVsT2M?oc=5\">States file more lawsuits over Trump administration’s offshore wind lease buyouts</a></li>\n        <li>[2026-12-31] <a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE9zcnVCR1hUVEhPdFBqanVlY2pKMy1DWF9TNmRvek5VVXFDQV9jUzdLeWkwRnRRUDQwU0pmNlZPZWw1VHFnTi03dHJvQnJWaGhJN0oxSEpvSVM3dnB3Uk9EOXNnMjRCVnM5cWZZZnk2VExUZw?oc=5\">China Completes 25 MW Offshore Wind Turbine Built To Withstand Category 17 Typhoons</a></li>\n        <li>[2026-12-31] <a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxPMjRDdmlUcE1CU0tYZXhhblFyZENBRV9PQzJVWDVkdzAxbFlvb0hlX2FlS2owMmRPMUFnUDlWRzFBWjFTMTRMQVFzN25kbzM4NHV5RHdTb3I0c0g0a01IWUtxYWJiNWVWcGZUTU01S3NPYmYxd094ZmFCY3g5UkpMYUxMWS1VS2JFektEN1lvMFg4bWR6al92X0dVQV8zOTVoVmNfZ2J3amtkc25pTW1qU9IBtgFBVV95cUxOMUZhUUp6dFdvZWptTkpRSW5FSkswVWd0dXVpYXl1a1VQNjVUVjNQWExlX3ZuTkpKd3djNWtNV3FySHVhTGxHaE9FaUVTb1JMSVFtLXQ4R2JzZENWaWxrRnNrTEI3TXNneHNucXA0NkdQLWpTSjJLbkRxX3h2bGNNSHpxNnB2OHJPVF93N0cxUEVmM0UtU1VuVlR2OWdFSzFHU3htejVreEtzN1U4YkZyNlhmOHlfQQ?oc=5\">Taiwan’s wind energy ambition collides with island’s endangered white dolphins</a></li>\n        <li>[2026-12-31] <a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxONkt2RWRVRWF4T2s3bnVKd0xEWll6emttRk1YM0hNM01mNDJTVFN1QlhKNmJOY01jMUMxR3dQUExhTzhwMTM3Y21oZjN3TXREUU9kbnNIdzJMdE84T25rWXFvMUlHUVFHNW1EQmhXV2xOSTZucm1GVnR0Rnc3ZzlZUWl3VVZjMGtiLVNXQURIU2oxbnhqYWlENUdnZTd6WWFtN1hGUEtkM3BGTXJf?oc=5\">Cadeler Lands Major Offshore Wind Contract as Scotland’s Inch Cape Delivers First Power</a></li>\n        <li>[2026-12-31] <a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxPNi1nTk5OYmJoaVlxd2h1UGhJVnBUM19RRGdlRnNDWngyT05pWVdoSUxIZFlMcjhnY19OSXdsbEJLUlNoS3JQX3Q3Qy13R3l0R1VYLWRLSkFTWDdqWHdwZlNVaGlsdEVtMmNVM2VocDRYRUNoV0ZZR0F0N3NlYU1mWldlLUo4Y1lmcnBSVjVSbk00Vm94bXlHcTd5UFdQMDBSY2FDUXdpZW1CU3lMR0dmUGRR?oc=5\">Massachusetts and Nova Scotia offshore wind RFI submissions close today</a></li>\n        <li>[2026-12-31] <a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxQWjdDY2FORUxJdS12UzIzczBvQTUyVWt6NlhuNjJNRFlGWkx3MVhiNjBLQjI0Y284RzI2bjJ2SVU2cEdsdVpoM01PZGRGSml1MG9hX2xBbzVNZUZFQ1RKcnlHY29nRWJLZFZpcFk1YTZKNDBna1QwenZySzRtS3NOWHQ5Mko3eGMxVHI5bC1TYVE4akJQRjVBSXFzcw?oc=5\">Inch Cape offshore wind farm delivers first power</a></li>\n    </ul>\n\n    <h2>산업 시사점</h2>\n    <ul>\n        <li>\n            <b>국내외 해상풍력 시장의 양적·질적 성장 가속화</b>\n            <br>국내외를 막론하고 해상풍력은 탄소중립 실현을 위한 핵심 에너지원으로 자리잡고 있습니다. 국내는 정부의 강력한 착공 의지와 함께 지원선 건조, 지자체 중심의 예비지구 지정 등이 어우러져 본격적인 인프라 확충 국면에 진입했습니다. 해외에서는 중국의 25MW급 초대형 터빈 개발 성공과 미국·영국 등의 상업 가동 개시를 통해 기술적 한계가 빠르게 극복되고 있습니다.\n        </li>\n        <li>\n            <b>주민 수용성 확보 및 리스크 관리의 중요성 증대</b>\n            <br>국내의 경우 제주 추자해상풍력 사례처럼 이익공유 조례 개선을 통해 사업자 부담을 낮추고 주민 수용성을 높이려는 유연한 제도적 접근이 이루어지고 있습니다. 반면, 해외 일부 지역에서는 프로젝트 지연 위험이나 환경 보호 이슈(돌고래 서식지 등), 규제 관련 소송 등이 리스크 요인으로 작용하고 있으므로, 향후 투자 및 프로젝트 수행 시 지역 사회와의 상생 및 철저한 리스크 관리가 성패를 가르는 핵심 요인이 될 것입니다.\n        </li>\n    </ul>\n</body>\n</html>\n",
-  "lastUpdated": "2027-01-01",
+  "latestReport": "\n<div>\n    <h2>주요 이슈 요약</h2>\n    <ul>\n        <li>\n            <b>정부 정책 및 국가 주도 해상풍력 확대</b>\n            <br>정부는 역대 최대 규모의 해상풍력 착공을 추진하며, 제12차 전기본을 통해 재생에너지와 원전의 조화를 도모하고 있습니다. 특히 국가가 직접 입지를 개발하는 방식을 도입하여 전북과 충남 지역을 중심으로 대규모 해상풍력 시대가 열리고 있습니다.\n            <ul>\n                <li>[신년사]기후장관 \"역대 최대 해상풍력 착공…12차 전기본에 재생·원전 조화\"</li>\n                <li>해상풍력도 국가가 입지를 개발한다…전북·충남 2.5GW 시대 개막</li>\n            </ul>\n        </li>\n        <li>\n            <b>국내 풍력 산업 공급망 및 민간 중심 생태계 성장</b>\n            <br>풍력 사업에서 민간의 역할이 강조되는 가운데, 국내 기업들이 글로벌 해상풍력 하부구조물 시장으로 도약하기 위한 기반을 다지고 있습니다. 또한 풍력 발전은 에너지 안보 강화와 지역 경제 활성화에 기여하고 있습니다.\n            <ul>\n                <li>[인터뷰] 소동욱 한국서부발전 전 풍력사업실장</li>\n                <li>삼일씨엔에스 군산공장, 해상풍력 하부구조물 글로벌 기업으로 도약</li>\n                <li>[분석] 해상풍력, 민간이 좌우한다</li>\n                <li>풍력, 에너지 안보 강화·지역경제 활성화 등 다각적 효과 창출</li>\n            </ul>\n        </li>\n        <li>\n            <b>기술 고도화 및 글로벌 시장 동향</b>\n            <br>해외에서는 20MW급 해상풍력 터빈이 해상 가동을 시작하고 25MW 모델이 생산 단계에 진입하는 등 기술적 진화가 가속화되고 있습니다. 한편 유럽의 사업 취소·연기 사례는 국내 공급망이 주시해야 할 중요한 리스크 신호로 분석됩니다.\n            <ul>\n                <li>[ESG특집] 유럽 해상풍력 사업자들 취소·연기 경고…한국 공급망이 봐야 할 신호</li>\n                <li>풍력발전 날개 결빙, 풍속별 발전량 곡선 바꾼다</li>\n                <li>Offshore Wind Turbines in 2026: 20 MW Turbine Starts Operating at Sea, 25 MW Model Reaches Production</li>\n                <li>Philippines seeks to advance offshore wind development</li>\n                <li>France Rescues Stranded Ship That Was Drifting Toward Offshore Wind Farm</li>\n            </ul>\n        </li>\n    </ul>\n\n    <h2>기사 목록</h2>\n    \n    <h3>[국내 이슈]</h3>\n    <ul>\n        <li>[2027-01-01] <a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE1wVFNiTkRqcURhMFJqUmxNbHlwSnhibU1pMS1fM1dScEZ1Sm1femRvZGNHbW5wOEpIRWw0SmQ1QUt2RDBoX1l6ekxaenRRR1B6Z3ZnYlBNTkxCRGxNR3Zxc9IBeEFVX3lxTFBBV1dhdkhZVjVIU0gzbDVGcE1TcDk5NmRqeDRqVi1qb09XZVc1SFJSalJXTU9aV2dGa1lMclNPdF9JRkVRN1BGYlBmUmhYTHpyT1gweVJzS1NmM0EzVndqM3V5Nkw4LVFoSHd1NkY0WFpvbmJVTl9xMg?oc=5\" target=\"_blank\">[신년사]기후장관 \"역대 최대 해상풍력 착공…12차 전기본에 재생·원전 조화\"</a></li>\n        <li>[2027-01-01] <a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE9sZmRnWjZZbWpEXzV2Z1Vnd25GT05kbFRrOVp1TTNpVlJRT1VBNUVGa2JJQnhZZVdRQmpmTm1HR0ZJRVB5UGt0SkNoaVhmSThFano1WlI2X2NEVms2VFYtUi1kWDZwVUF3STg2MQ?oc=5\" target=\"_blank\">[인터뷰] 소동욱 한국서부발전 전 풍력사업실장</a></li>\n        <li>[2027-01-01] <a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE42Y3ZCZkpHaXRZZU4xVmMza1V3MHlHTnZpNEtKb2Y0a3lycDVmeWZ3cVMtaGNIVy04cVYycVRsN3pzbVBLRU1rSzdRU1FLbWRnMW1Hd0lwM2k3LWxmT01vcTlnb1RXT0c3WFBV?oc=5\" target=\"_blank\">삼일씨엔에스 군산공장, 해상풍력 하부구조물 글로벌 기업으로 도약</a></li>\n        <li>[2027-01-01] <a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE44YWwxWVN0OEtsV3RyMms5cWxTUGdXc1BMWFZySDlWaE5sMzYybmxlYURNWmtod0l2TEFZSERhRXN0STRkQWswMmUxaE9NaG5MM3V2aGFUaThoZmNGMDV3SzRGS2l0NFRyb1JPSmxB?oc=5\" target=\"_blank\">[인터뷰] 소동욱 한국서부발전 전 풍력사업실장</a></li>\n        <li>[2027-01-01] <a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE1Ga2g3WTVvX2E1S2NyenA3Mi1nMmpTZFQ1ek5FSFpHTXZCNEtIVE9ablh0T0JQVUdrUUp5LTBYRUZESE55VWlhdURwRVhHSnRBLWZWZjZUQWYwbjBaU3FtbTc4dkFrNDBDMXdFVDdiV2tNZw?oc=5\" target=\"_blank\">[분석] 해상풍력, 민간이 좌우한다</a></li>\n        <li>[2027-01-01] <a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE1UZ05pS0c0OUlsRjczYXZCcG5tZ1JCeXc0ZEwxYUV0bGE2MnQtZENQM0pMcDZfcjBldjR0UnN0ZjFjMXZQXzhhM2lJTXlZTzUzZ3NXbjNkQzJtVzA5eURxaE1sb2w2T3V1Z1lFZdIBcEFVX3lxTFB6RkNFbDlSUVVtNjJhZDdwMm8wVkJ5ZnlEcENOQk1xMjd6MnJjY3hTRGMwaXFNNTh1WFRhemhBTkZvakVWRUNlMVlBNWNzWFBRbHlubHV0WmN1eTFvOTNNV3JYNUQzSURQRVh0cmM0a2w?oc=5\" target=\"_blank\">풍력, 에너지 안보 강화·지역경제 활성화 등 다각적 효과 창출</a></li>\n        <li>[2027-01-01] <a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE50NkFRQVp3ZWFROGlUR0M0NXowNmtVekxTZC1ZYXZGcHhZR3BjdG1hTzlFU1J2WVZUTzBDT0I5VDMxOXFtNzV1UXZrWlhBZlJ1dVRMRXpJTHJaRWtwRWV1QkdXUHJybFNjVGNETg?oc=5\" target=\"_blank\">해상풍력도 국가가 입지를 개발한다…전북·충남 2.5GW 시대 개막</a></li>\n        <li>[2027-01-01] <a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE5KejZFc3A5VHZqa3NyMEhvXzJkNGxUVEtjZVlqXzgtekpwc3lNd3NXU1RUVWxUSzJIb1JYMndHVWgxVmJrQk9HV05WMFNMSGQ5emZ0ZU9GNzVoWmc?oc=5\" target=\"_blank\">[ESG특집] 유럽 해상풍력 사업자들 취소·연기 경고…한국 공급망이 봐야 할 신호</a></li>\n        <li>[2027-01-01] <a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE1LRGZHNG9fTm5HQ0E1Z1dONEZreUNDSzRTWExyQ194ZEozeEl1WGcxOTBPdEFUR2lIQjdXTklDVDNQUkxoM0dWSVFEWXlFdEp1NE9tXzRYYmdiSU1fWGs2ZUtZUk1YQQ?oc=5\" target=\"_blank\">풍력발전 날개 결빙, 풍속별 발전량 곡선 바꾼다</a></li>\n    </ul>\n\n    <h3>[해외 이슈]</h3>\n    <ul>\n        <li>[2027-01-01] <a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxNMHNpdTMyOEg4QnVwMS1lUGpiamNDYUJoc0NQZjlwanRyZWFQZ1BkUmVYYTR3TGhPZ2hYcDN1eWpycUQzVThGbDVfeGNjcmNiVXNjT3ZwejZuTk1fbUxJNHR4TGo2NnhsWGdYUkl2QWhTcVlYR1c0LUt6TWxuU1g4c0tWNTVOcnJTelBQWC1vTUFuZVNiV0dQNFI3V1ZSQ1ptaktVRG12bkkxTTg5R3VWTg?oc=5\" target=\"_blank\">France Rescues Stranded Ship That Was Drifting Toward Offshore Wind Farm</a></li>\n        <li>[2027-01-01] <a href=\"https://news.google.com/rss/articles/CBMi1gFBVV95cUxNR3BYS3hKTi1MRkdlQnMxRmc4Q3pkSFY3THJ1cjJubG9ZOFBZTlpuRlV1dDAwUEZtRUtNeXYtck5wNWJ1eDJiWGlwRGZqRmUwb1NyUjJhVEgwcTN4OGpCVzRRRTEyWDc5aHQtUTFEUlJEcmhqY0pNM2FsMUI4bW0tb2hMT0M0UUsxUE5tZ2ZQallpOEJzX2ZhdGZIMEtlVXE1UUhzU3g2QlB3R1kzRjc4Rm4wNFpZNVNCOVk1RnlPZWZGME9ocG8xWm5LVlgtcUVCVGlEX2hR?oc=5\" target=\"_blank\">Offshore Wind Turbines in 2026: 20 MW Turbine Starts Operating at Sea, 25 MW Model Reaches Production</a></li>\n        <li>[2027-01-01] <a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVGNlYS1la282NjhDejdNOXFqbXJuRUhjRTdUUnloTW5oODBKd1l4SllBQTZFUzVGRTZmYVd5d1NrM1V6eVFoMnFiYzRMR3V2Wmw4RWhGZnlReU42WWdPbjk2M1c4dXd6eTVJbnZpdHpKdkFWSDUxTHZucHV4OE9fWTRHUWRUNjF2em5jMG1KdDgzT1VoeVJBdWpRNUwtOXp3Rkk2SnhzR1RNNjQ?oc=5\" target=\"_blank\">Philippines seeks to advance offshore wind development</a></li>\n    </ul>\n\n    <h2>산업 시사점</h2>\n    <ul>\n        <li>\n            <b>국가 주도형 입지 개발을 통한 사업 가속화</b>\n            <br>정부의 강력한 의지와 국가 주도 입지 개발 방식의 도입은 인허가 지연 등 그간 해상풍력 사업의 주요 걸림돌을 해소하는 데 크게 기여할 것입니다. 특히 전북과 충남을 중심으로 한 대규모 프로젝트 추진은 국내 풍력 시장의 양적 성장을 견인할 전망입니다.\n        </li>\n        <li>\n            <b>글로벌 기술 발전 속도에 맞춘 공급망 경쟁력 확보 필요</b>\n            <br>해외에서는 이미 20MW~25MW급 초대형 터빈 상용화 단계에 진입하고 있습니다. 국내 부품 및 하부구조물 제조 기업들은 글로벌 기술 트렌드에 발맞추어 고도화된 제품 생산 능력을 갖추어야 합니다.\n        </li>\n        <li>\n            <b>해외 리스크 요인 모니터링을 통한 리스크 관리 강화</b>\n            <br>유럽 지역의 해상풍력 사업 취소 및 연기 사태는 고금리, 공급망 불안정 등 글로벌 업황의 변동성을 보여주는 지표입니다. 국내 민간 사업자들과 공급망 역시 이러한 대외 리스크를 면밀히 분석하고 철저한 사업성 검증을 바탕으로 프로젝트를 추진해야 합니다.\n        </li>\n    </ul>\n</div>\n",
+  "lastUpdated": "2027-01-02",
   "keywords": [
     {
       "sheetName": "국내",
